@@ -1,1 +1,1 @@
-![](https://www.dropbox.com/s/gv552jhvhy4124g/coord_index.pdf)
+![](https://www.dropbox.com/s/sqtapbnz55b82xf/Untitled.png?dl=0)![](https://www.dropbox.com/s/gv552jhvhy4124g/coord_index.pdf)
