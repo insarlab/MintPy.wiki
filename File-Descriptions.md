@@ -20,9 +20,11 @@ i.e. velocity, dem, rmse, temporal_coherence, mask
 -    velocity.h5 = single_dataset type, Line-Of-Sight (LOS) velocity, generated in time series inversion step  
 
 ## Prefixes  
--    Seeded_* = referencing/seeding in space
--    geo_* = geocoding  
--    subset_* = subset/crop in space  
+-    geo_* = transformed from radar coord to geo coord using geocode.py  
+-    Modified_* = network modification using modify_network.py  
+-    subset_* = subset/crop in space using subset.py  
+-    Seeded_* = referencing/seeding in space using seed_data.py  
+
 
 
 ## Suffixes  
