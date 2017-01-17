@@ -9,15 +9,25 @@ i.e. timeseries
 -    single_dataset (1group-1dset-1atr) = one group with one dataset and one attribute dict per group  
 i.e. velocity, dem, rmse, temporal_coherence, mask
 
-## Default File Names
--    unwrapIfgram.h5 = multi_group type, unwrapped interferograms loaded from ROI_PAC, generated in load_data step
+## Default File Names  
+### multi_group  
+-    coherence.h5 = spatial coherence files loaded from ROI_PAC, generated in load_data step
 -    snaphuConnectComponent.h5 = multi_group type, mask of connect component files from SNAPHU phase unwrapping, loaded from ROI_PAC, generated in load_data step
--    unwrapIfgram.h5 = multi_group type, wrapped interferograms loaded from ROI_PAC, generated in load_data step
--    coherence.h5 = multi_group type, spatial coherence files loaded from ROI_PAC, generated in load_data step
+-    wrapIfgram.h5 = wrapped interferograms loaded from ROI_PAC, generated in load_data step
+-    unwrapIfgram.h5 = unwrapped interferograms loaded from ROI_PAC, generated in load_data step
+
+### multi_dataset  
+-    timeseries.h5 = multi_dataset type, time series displacement, generated in network inversion step   
+
+### single_dataset  
+-    average_spatial_coherence.h5 = temporal mean of all spatial coherence, generated from coherence.h5 in data loading step
+-    maskAmp.h5 = mask of non-zero amplitude pixels, generated from .unw file list in data loading step
+-    velocity.h5 = single_dataset type, Line-Of-Sight (LOS) velocity, generated in time series inversion step  
+
+### ROI_PAC files
 -    geomap_*rlks.trans = ROI_PAC file, with inverse mapping transformation from radar to geo coordinates, check more [ROI_PAC File Descriptions](http://roipac.org/cgi-bin/moin.cgi/FileDescriptions), copied in load_data step   
 -    radar_*rlks.hgt = ROI_PAC DEM file in radar coordinate, check more [ROI_PAC File Descriptions](http://roipac.org/cgi-bin/moin.cgi/FileDescriptions), copied in load_data step   
--    timeseries.h5 = multi_dataset type, time series displacement, generated in network inversion step   
--    velocity.h5 = single_dataset type, Line-Of-Sight (LOS) velocity, generated in time series inversion step  
+
 
 ## Prefixes  
 -    geo_* = transformed from radar coord to geo coord using geocode.py  
