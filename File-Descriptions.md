@@ -28,8 +28,8 @@ i.e. velocity, dem, rmse, temporal_coherence, mask
 
 
 ## Suffixes  
--    *_ECMWF/MERRA/NARR = tropospheric correction using PyAPS, name is the weather re-analysis data used to estimate the tropospheric phase delay  
 -    *_demCor = DEM error correction in time series domain  
+-    *_ex = date(s) have been dropped  
+-    *_ECMWF/MERRA/NARR = tropospheric correction using PyAPS, name is the weather re-analysis data used to estimate the tropospheric phase delay  
+-    *_plane/quadratic/... = phase ramp removal  
 -    *_refDate = referencing in time  
--    *_plane/quadratic/... = phase ramp removal
--    *_ex = date(s) have been dropped
