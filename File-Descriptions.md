@@ -21,7 +21,7 @@ i.e. velocity, dem, rmse, temporal_coherence, mask
 
 ### single_dataset  
 -    average_spatial_coherence.h5 = temporal mean of all spatial coherence, generated from coherence.h5 in data loading step
--    maskAmp.h5 = mask of non-zero amplitude pixels, generated from .unw file list in data loading step
+-    Mask.h5 = mask of non-zero amplitude pixels, generated from .unw file list in data loading step
 -    velocity.h5 = single_dataset type, Line-Of-Sight (LOS) velocity, generated in time series inversion step  
 
 ### ROI_PAC files
