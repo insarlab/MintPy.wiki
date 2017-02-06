@@ -1,11 +1,11 @@
-Use the following commands to convert PySAR product into UNAVCO InSAR Archive format:    
+Use the following commands to convert PySAR product into [UNAVCO InSAR Archive](https://winsar.unavco.org/portal/insar/) format. All files should be geocoded in the same coordinations and resolution.       
 
     add_attribute.py timeseries.h5 add_attribute.txt
     save_unavco.py timeseries.h5 -i incidence_angle -d dem.h5 -c temporal_coherence.h5 -m mask.h5
-   
-   
-Create an text file (i.e. *add_attribute.txt*) with the following attributes and manual modify them for your dataset.   
+
 #### add_attribute.txt
+Create an text file (i.e. *add_attribute.txt*) with the following attributes and manual modify them for your dataset.   
+
     ##### UNAVCO Required Metadata
     mission              = ALOS                 # ERS,ENV,S1,RS1,RS2,CSK,TSX,JERS,ALOS,ALOS2
     beam_mode            = FB                   # S2,FB08,IW
@@ -46,3 +46,5 @@ Create an text file (i.e. *add_attribute.txt*) with the following attributes and
     referencePdf = 'https://yunjunzhang.files.wordpress.com/2015/01/yunjun_2016_agu.pdf'
     unavcoUrl    = ''
 
+#### Reference
+[Product Format Specification of UNAVCO InSAR Product Archive](https://docs.google.com/document/d/1fm6RY8aL4hhRa88M9cd_Ejh6OL3YfibfjN1UQ7TWsmI/edit)
