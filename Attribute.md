@@ -2,9 +2,38 @@ PySAR mainly use attribute name from ROI_PAC, with some additional attributes ge
 
 If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *100416-100901_baseline.rsc*) and basic metadata file (i.e. *filt_100416-100901-sim_HDR_4rlks_c10.unw.rsc*) will be imported into PySAR.    
 
-### ROI_PAC attributes used in PySAR:   
+### [ROI_PAC attribute](http://www.geo.cornell.edu/eas/PeoplePlaces/Faculty/matt/pub/winsar/InSAR_textbook_for_web_2014.pdf) used in PySAR:   
 +  FILE_LENGTH = number of rows  
 +  WIDTH = number of columns  
-+  STARTING_RANGE = Distance from satellite to first ground pixel (m), used in incidence_angle calculation
-+  RANGE_PIXEL_SIZE = Slant range pixel size (search for pixel_ratio to convert to ground size)
-+  AZIMUTH_PIXEL_SIZE = Azimuth pixel size at orbital altitude 
++  X/Y_STEP = Ground resolution in degree in Longitude/latitude direction, for geocoded product   
++  X/Y_FIRST = Longitude/latitude in degree of the first pixel - Upper left corner, for geocoded product
++  WAVELENGTH = Radar wavelength (m)
++  RANGE_PIXEL_SIZE = Slant range pixel size (search for pixel_ratio to convert to ground size, in m), used in dem_error, incidence_angle, multilook, transect.   
++  AZIMUTH_PIXEL_SIZE = Azimuth pixel size at orbital altitude (multiply by Re/(Re+h) for ground size (m), where Re is the local earth radius), used in baseline_error/trop and multilook.   
++  EARTH_RADIUS = Best fitting spheroid radius (m), used in dem_error, incidence_angle, convert2mat   
++  CENTER_LINE_UTC = Time at middle of interferogram (seconds)   
++  HEIGHT = Height of satellite (m), used in dem_error, incidence_angle, convert2mat   
++  STARTING_RANGE = Distance from satellite to first ground pixel (m), used in incidence_angle calculation   
++  LOOK_REF1/2 = Look angle at corner 1/2 (degree), not accurate   
++  LAT/LON_REF1/2/3/4 = Latitude/longitude at corner 1/2/3/4 (degree), used in save_unavco   
++  DATE12 = (date1)-(date2), master - slave date of interferogram in 6 digit number   
++  DATE = Date of master scene in 6 digit number   
++  PLATFORM = satellite/sensor name, used in Local Oscillator Drift correction for Envisat   
++  PRF = Pulse repetition frequency (Hz), used in save_unavco   
++  ANTENNA_SIDE = -1 for right looking radar
++  HEADING = Spacecraft heading at peg point (degree), used in asc_desc, los2enu   
++  ORBIT_DIRECTION = ascending, or descending   
++  P_BASELINE_TOP_HDR = Perpendicular baseline at top of interferogram (m), used in _network, _pysar_utilities   
++  P_BASELINE_BOTTOM_HDR = Perpendicular baseline at bottom of interferogram (m), used in _network, _pysar_utilities   
++  H_BASELINE_RATE_HDR = Rate of change of horizontal baseline as a function of line number (linear term), used in _pysar_utilities   
++  H_BASELINE_TOP_HDR = Horizontal baseline separation at the top of the interferogram calculated from orbital parameters, used in _pysar_utilities   
++  V_BASELINE_RATE_HDR = Linear term for vertical baseline change, used in _pysar_utilities   
++  V_BASELINE_TOP_HDR = Vertical baseline separation at top of the interferogram, used in _pysar_utilities   
+   
+### PySAR attribute:   
++  FILE_TYPE = 
++  P_BASELINE_TIMESERIES = 
++  UNIT = 
++  ref_x/y/lat/lon = 
++  ref_date = 
++  subest_x0/y0/x1/y1 = 
