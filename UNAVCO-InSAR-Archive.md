@@ -47,4 +47,4 @@ Create an text file (i.e. *add_attribute.txt*) with the following attributes and
     unavcoUrl    = ''
 
 #### Reference
-[Product Format Specification of UNAVCO InSAR Product Archive](https://docs.google.com/document/d/1fm6RY8aL4hhRa88M9cd_Ejh6OL3YfibfjN1UQ7TWsmI/edit)
+Baker, S., (2015), Product Format Specification of UNAVCO InSAR Product Archive [DOC](https://docs.google.com/document/d/1fm6RY8aL4hhRa88M9cd_Ejh6OL3YfibfjN1UQ7TWsmI/edit)
