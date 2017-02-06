@@ -1,0 +1,48 @@
+Use the following commands to convert PySAR product into UNAVCO InSAR Archive format:    
+
+    add_attribute.py timeseries.h5 add_attribute.txt
+    save_unavco.py timeseries.h5 -i incidence_angle -d dem.h5 -c temporal_coherence.h5 -m mask.h5
+   
+   
+Create an text file (i.e. *add_attribute.txt*) with the following attributes and manual modify them for your dataset.   
+#### add_attribute.txt
+    ##### UNAVCO Required Metadata
+    mission              = ALOS                 # ERS,ENV,S1,RS1,RS2,CSK,TSX,JERS,ALOS,ALOS2
+    beam_mode            = FB                   # S2,FB08,IW
+    beam_swath           = 70km
+    relative_orbit       = 422
+    #first_date          =                      # grab by script
+    #last_date           =                      # grab by script
+    #scene_footprint     =                      # grab by script
+    processing_type      = LOS_TIMESERIES
+    processing_software  = ROI_PAC
+    #history             =                      # grab by script
+    
+    ##### UNAVCO Recommended Metadata
+    frame                    = 650              # first frame number
+    #flight_direction        =                  # grab by script
+    #look_direction          =                  # grab by script
+    #polarization            =
+    #prf                     =                  # grab by script
+    #wavelength              =                  # grab by script
+    atmos_correct_method     = ERA-Interim
+    processing_dem           = GSI_DEHM_10m
+    unwrap_method            = SNAPHU
+    post_processing_method   = PySAR
+    #master_platform         =            #For INTERFEROGRAM products
+    #master_absolute_orbit   =            #For INTERFEROGRAM products
+    #master_doppler          =            #For INTERFEROGRAM products
+    #slave_platform          =            #For INTERFEROGRAM products
+    #slave_absolute_orbit    =            #For INTERFEROGRAM products
+    #slave_doppler           =            #For INTERFEROGRAM products
+    #percent_unwrapped       =
+    #average_coherence       =
+    #max_coherence           =
+    #percent_atmos_corrected =
+    #baseline_perp           =
+    
+    ##### INSARMAPS Metadata
+    reference    = 'Yunjun, Z., Amelung F., Aoki Y., (2016). Poster: A time series InSAR survey of volcanic deformation in Kyushu, SW Japan with JERS and ALOS data (G51B-1113). AGU Fall Meeting 2016, Dec 12-16, 2016, San Francisco, CA, USA.'
+    referencePdf = 'https://yunjunzhang.files.wordpress.com/2015/01/yunjun_2016_agu.pdf'
+    unavcoUrl    = ''
+
