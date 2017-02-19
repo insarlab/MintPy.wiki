@@ -1,4 +1,4 @@
-There are two coordination systems in PySAR: **radar coordinate** and **geo coordinate**. Geo coordinate is defined in WGS84 coordination for horizontal direction, and determined by the following [ROI_PAC attributes](https://github.com/yunjunz/PySAR/wiki/Attribute) in latitude and longitude. The following shows examples from *AlosAT422F650/geo_velocity.h5*:
+There are two coordination systems in PySAR: **radar coordinate** and **geo coordinate**. Geo coordinate is defined in WGS84 coordination for horizontal direction, and determined by the following [ROI_PAC attributes](https://github.com/yunjunz/PySAR/wiki/Attributes) in latitude and longitude. The following shows examples from *AlosAT422F650/geo_velocity.h5*:
 
     X_FIRST    131.02409876
     Y_FIRST    33.63756779
