@@ -2,11 +2,11 @@ PySAR use HDF5 file internally. It loads ROI_PAC file into .h5 file in the begin
 
 ## HDF5 File Types  
 There are 3 types of HDF5 file structures used in PySAR:  
--    multi_group (Ngroup-1dset-1atr) = multiple groups with one dataset and one attribute dict per group  
+-    multi_group (**Ngroup-1dset-1atr**) = multiple groups with one dataset and one attribute dict per group  
 i.e. interferograms, coherence, wrapped, snaphu_connect_component
--    multi_dataset (1group-Ndset-1atr) = one group with multiple dataset and one attribute dict per group   
+-    multi_dataset (**1group-Ndset-1atr**) = one group with multiple dataset and one attribute dict per group   
 i.e. timeseries
--    single_dataset (1group-1dset-1atr) = one group with one dataset and one attribute dict per group  
+-    single_dataset (**1group-1dset-1atr**) = one group with one dataset and one attribute dict per group  
 i.e. velocity, dem, rmse, temporal_coherence, mask
 
 ## Default File Names  
