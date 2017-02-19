@@ -7,4 +7,6 @@ There are two coordination systems in PySAR: **radar coordinate** and **geo coor
     X_UNIT     degrees
     Y_UNIT     degrees
 
-X/Y_FIRST are the longitude/latitude value of the first (upper left corner) pixel’s upper left corner, as shown below:
+X/Y_FIRST are the longitude/latitude value of the first (upper left corner) pixel’s upper left corner, as shown below:   
+   
+<img src="https://github.com/yunjunz/PySAR/blob/master/doc/coord_index.png" width="400">
