@@ -2,7 +2,7 @@
 * [Home](https://github.com/yunjunz/PySAR/wiki)
 * [pysarApp](https://github.com/yunjunz/PySAR/wiki/pysarApp)
 * [File Description](https://github.com/yunjunz/PySAR/wiki/File-Descriptions)
-* [Attribute](https://github.com/yunjunz/PySAR/wiki/Attribute)
+* [Attributes](https://github.com/yunjunz/PySAR/wiki/Attributes)
 * [Coordinate](https://github.com/yunjunz/PySAR/wiki/Coordinate)
 
 **Output**
