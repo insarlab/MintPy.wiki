@@ -32,11 +32,11 @@
 *.sm_flt  (filtered *.flt interferogram)  
  
 ******************************DIFF & GEOCODE*******************************************      
-*.diff   (remove flatten signals and topography signals)  
+*.diff   (interferogram that has removed flatten signals and topography signals)  
 *.flag   (masked file based on coherence map, 0 and 1, only used for Branch-cut unwrapping )  
    
 *.mask.ras (masked file for MCF unwrapping, also masked based on coherence)   
-*.unw       (unwrapped file , data type order is different from that of ROI_PAC's .unw file)  
+*.unw       (unwrapped interferogram, usually unwrapped from *.diff , data type order is different from that of ROI_PAC's .unw file)  
   
 The same thing as ISP, all files based on filtering will include "sm", e.g., *sm.diff,  *.sm.unw, but the final part of  suffix will not change.    
        
