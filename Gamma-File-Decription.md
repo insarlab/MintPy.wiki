@@ -5,7 +5,7 @@ ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focus
   
 **************************  MSP **************************  
           (skipped here)  
-*************************  ISP  **************************  
+*************************  *ISP*  **************************  
 *.slc    (same thing as roi_pac)  
 *.slc.par  (parameters' file about orbit, width, length, time, ... But parameters in *.par file is far less than *.rsc file)  
 *.mli      (magnitude image of SLC after doing multilook)  
