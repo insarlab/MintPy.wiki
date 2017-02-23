@@ -6,16 +6,16 @@ ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focus
 **************************  MSP **************************  
           (skipped here)  
 *************************  ISP  **************************  
-1. *.slc    (same thing as roi_pac)  
-2. *.slc.par  (parameters' file about orbit, width, length, time, ... But parameters in *.par file is far less than *.rsc file)  
-3. *.mli      (magnitude image of SLC after doing multilook)  
-4. *.mli.par  (same thing like *.slc.par, but width and length are changed due to multi-looking)  
-5. *.rslc     (co-registrated SLC, for TS-InSAR, usually coregistrated to one master image)  
-6. *.rslc.par  (parameter file of *.rslc,  absolutely same as *.slc.par)  
-7. *.rmli      (co-registrated magnitude images of multi-looked SLC)  
-8. *.rmli.par  (parameter file of ...)   
+1.  *.slc    (same thing as roi_pac)  
+2.  *.slc.par  (parameters' file about orbit, width, length, time, ... But parameters in *.par file is far less than *.rsc file)  
+3.  *.mli      (magnitude image of SLC after doing multilook)  
+4.  *.mli.par  (same thing like *.slc.par, but width and length are changed due to multi-looking)  
+5.  *.rslc     (co-registrated SLC, for TS-InSAR, usually coregistrated to one master image)  
+6.  *.rslc.par  (parameter file of *.rslc,  absolutely same as *.slc.par)  
+7.  *.rmli      (co-registrated magnitude images of multi-looked SLC)  
+8.  *.rmli.par  (parameter file of ...)   
 
-9. *.off      (offset file of co-registration, fitted polynomial parameters, length, width)  
+9.  *.off      (offset file of co-registration, fitted polynomial parameters, length, width)  
 10. *.offs     (COMPLEX file, offset value in each chosen points, real and imaginary parts for Range and Azimuth offset)   
 11. *.snr      (std of co-registration in each point, which will be used to mask some points based on a threshold)  
 12. *.offset   ( text file of *.offs)  
@@ -45,4 +45,5 @@ The same thing as ISP, all files based on filtering will include "sm", e.g., *sm
 27. *.dem     (..... in UTM coordinates)    
   
 28. *.utm_to_rdc  (lookup table: from utm to radar coordinates)     
-*******************************************************************************************************      
+*******************************************************************************************************    
+    
