@@ -14,7 +14,7 @@
 *.rmli      (co-registrated magnitude images of multi-looked SLC)  
 *.rmli.par  (parameter file of ...)   
 
-*.off      (offset file of co-registration, fitted polynomial parameters, length, width)  
+*.off      (offset file of co-registration, include fitted polynomial parameters, length, width, ...)  
 *.offs     (COMPLEX file, offset value in each chosen points, real and imaginary parts for Range and Azimuth offset)   
 *.snr      (std of co-registration in each point, which will be used to mask some points based on a threshold)  
 *.offset   ( text file of *.offs)  
