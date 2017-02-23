@@ -3,9 +3,9 @@ Here will introduce some common names of GAMMA-based files from SLC step to Unwr
    
 ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focusing,  ISP for interferometry, DIFF&GEO for DInSAR and gecoding, IPTA mainly for TS-InSAR (conventional PS and SBAS).     
   
-**************************  MSP **************************  
+****************************MSP****************************  
           (skipped here)  
-*************************  *ISP*  **************************  
+****************************ISP****************************  
 *.slc    (same thing as roi_pac)  
 *.slc.par  (parameters' file about orbit, width, length, time, ... But parameters in *.par file is far less than *.rsc file)  
 *.mli      (magnitude image of SLC after doing multilook)  
@@ -44,6 +44,7 @@ The same thing as ISP, all files based on filtering will include "sm", e.g., *sm
 *.htg     (digital elevation model in radar coordinates)    
 *.dem     (..... in UTM coordinates)    
     
-*.utm_to_rdc  (lookup table: from utm to radar coordinates)       
+*.utm_to_rdc  (lookup table: from utm to radar coordinates)  
+       
 *******************************************************************************************************    
      
