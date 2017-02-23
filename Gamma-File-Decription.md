@@ -3,7 +3,7 @@ Basically, in GAMMA, we can name the file in any type if we want. Usually, there
 ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focusing,  ISP for interferometry, DIFF&GEO for DInSAR and gecoding, IPTA mainly for TS-InSAR (conventional PS and SBAS).   
 
 **************************  MSP **************************  
-(skipped here)  
+          (skipped here)  
 *************************  ISP  **************************  
 *.slc      (same thing as roi_pac)  
 *.slc.par  (parameters' file about orbit, width, length, time, ... But parameters in *.par file is far less than *.rsc file)  
@@ -31,17 +31,17 @@ ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focus
 *.smcc    (coherence map based on filtered interferogram)  
 *.sm_flt  (filtered *.flt interferogram)  
 
-******************************  DIFF & GEOCODE *******************************************  
+******************************  DIFF & GEOCODE *******************************************    
 *.diff   (remove flatten signals and topography signals)  
 *.flag   (masked file based on coherence map, 0 and 1, only used for Branch-cut unwrapping )  
-
-*.mask.ras (masked file for MCF unwrapping, also masked based on coherence)  
+  
+*.mask.ras (masked file for MCF unwrapping, also masked based on coherence)   
 *.unw       (unwrapped file , data type order is different from that of Roi_PAC's .unw file)  
-
-The same thing as ISP, all files based on filtering will include "sm", e.g., *sm.diff,  *.sm.unw, but the final part of  suffix will not change.  
- 
-*.htg     (digital elevation model in radar coordinates)  
-*.dem     (..... in UTM coordinates)  
-
-*.utm_to_rdc  (lookup table: from utm to radar coordinates)  
-*******************************************************************************************************  
+   
+The same thing as ISP, all files based on filtering will include "sm", e.g., *sm.diff,  *.sm.unw, but the final part of  suffix will not change.   
+   
+*.htg     (digital elevation model in radar coordinates)    
+*.dem     (..... in UTM coordinates)    
+  
+*.utm_to_rdc  (lookup table: from utm to radar coordinates)   
+*******************************************************************************************************    
