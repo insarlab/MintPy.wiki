@@ -1,7 +1,7 @@
 Basically, in GAMMA, we can name the file in any type if we want. But, there are also some common habit to name different types to make non-GAMMA guys readable, which is very similar like other softwares but not absolutely same.   
-Here will introduce some common names of GAMMA-based files from SLC step to Unwrapping step.    
+**Here will introduce some common names of GAMMA-based files from SLC step to Unwrapping step.**  
    
-**ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focusing,  ISP for interferometry, DIFF&GEO for DInSAR and gecoding, IPTA mainly for TS-InSAR (conventional PS and SBAS).**   
+*ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focusing,  ISP for interferometry, DIFF&GEO for DInSAR and gecoding, IPTA mainly for TS-InSAR (conventional PS and SBAS).*  
   
 ****************************MSP****************************  
           (skipped here)  
