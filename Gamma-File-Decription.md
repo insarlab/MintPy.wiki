@@ -43,6 +43,7 @@ The same thing as ISP, all files based on filtering will include "sm", e.g., *sm
        
 *.htg     (digital elevation model in radar coordinates)    
 *.dem     (..... in UTM coordinates)    
+*.dem.par (parameters of *.dem file, which is in UTM coordinates)    
     
 *.utm_to_rdc  (lookup table: from utm to radar coordinates)  
        
