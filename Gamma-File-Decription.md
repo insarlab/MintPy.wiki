@@ -1,7 +1,7 @@
 Basically, in GAMMA, we can name the file in any type if we want. But, there are also some common habit to name different types to make non-GAMMA guys readable, which is very similar like other softwares but not absolutely same.   
 Here will introduce some common names of GAMMA-based files from SLC step to Unwrapping step.    
    
-ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focusing,  ISP for interferometry, DIFF&GEO for DInSAR and gecoding, IPTA mainly for TS-InSAR (conventional PS and SBAS).     
+##ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focusing,  ISP for interferometry, DIFF&GEO for DInSAR and gecoding, IPTA mainly for TS-InSAR (conventional PS and SBAS).##       
   
 ****************************MSP****************************  
           (skipped here)  
@@ -39,7 +39,7 @@ ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focus
 *.mask.ras (masked file for MCF unwrapping, also masked based on coherence)   
 *.unw       (unwrapped file , data type order is different from that of Roi_PAC's .unw file)  
   
-The same thing as ISP, all files based on filtering will include "sm", e.g., *sm.diff,  *.sm.unw, but the final part of  suffix will not change.   
+##The same thing as ISP, all files based on filtering will include "sm", e.g., *sm.diff,  *.sm.unw, but the final part of  suffix will not change. ##  
        
 *.htg     (digital elevation model in radar coordinates)    
 *.dem     (..... in UTM coordinates)    
