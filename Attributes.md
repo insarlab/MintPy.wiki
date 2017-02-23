@@ -30,12 +30,15 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 +  V_BASELINE_TOP_HDR = Vertical baseline separation at top of the interferogram, used in _pysar_utilities   
    
 ### PySAR attribute:   
-+  FILE_TYPE = 
-+  P_BASELINE_TIMESERIES = 
-+  UNIT = 
-+  ref_x/y/lat/lon = 
-+  ref_date = 
-+  subest_x0/y0/x1/y1 = 
++  FILE_TYPE = file type, velocity, timeseries, interferograms, etc.; for non-HDF5 file, it's the file extension name.  
++  PROCESSOR = InSAR processor, i.e. isce, roipac, gamma
++  P_BASELINE_TIMESERIES = timeseries of perpendicular baseline
++  UNIT = data unit, i.e. m, m/yr, radian, and 1 for file without unit, such as coherence
++  ref_x/y/lat/lon = column/row/latitude/longitude of reference point
++  ref_date = reference date
++  subest_x0/y0/x1/y1 = start/end column/row number of subset in the original coverage
++  date1 = start time of dataset
++  date2 = end time of dataset
 
 ### [Google Sheet](https://docs.google.com/spreadsheets/d/186OBfDfp50vY_rfvffxb3OPVumrevIyzs_YHy3bNykc/edit#gid=0)
 
