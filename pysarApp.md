@@ -3,6 +3,8 @@ To run the default processing chain:
     cd SanAndreasT356EnvD/PYSAR/   
     pysarApp.py SanAndreasT356EnvD.template   
    
+SanAndreasT356EnvD.template is a text file with option names and values. An example is shown below:
+   
 ## Template
     pysar.unwrapFiles    = /SanAndreasT356EnvD/PROCESS/DONE/IFG*/filt*.unw
     pysar.corFiles       = /SanAndreasT356EnvD/PROCESS/DONE/IFG*/filt*rlks.cor
