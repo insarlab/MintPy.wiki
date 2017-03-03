@@ -9,4 +9,4 @@ There are two coordination systems in PySAR: **radar coordinate** and **geo coor
 
 X/Y_FIRST are the longitude/latitude value of the first (upper left corner) pixel’s upper left corner, as shown below:   
    
-<img src="https://github.com/yunjunz/PySAR/tree/master/docs/resources/coord_index.png" width="400">
+<img src="https://github.com/yunjunz/PySAR/blob/master/docs/resources/coord_index.png" width="400">
