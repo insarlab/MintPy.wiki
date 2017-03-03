@@ -1,7 +1,7 @@
 Use the following commands to convert PySAR product into [UNAVCO InSAR Archive](https://winsar.unavco.org/portal/insar/) format. All files should be geocoded in the same coordinations and resolution.       
 
     add_attribute.py timeseries.h5 add_attribute.txt
-    save_unavco.py timeseries.h5 -i incidence_angle -d dem.h5 -c temporal_coherence.h5 -m mask.h5
+    save_unavco.py timeseries.h5 -i incidence_angle.h5 -d dem.h5 -c temporal_coherence.h5 -m mask.h5
 
 #### add_attribute.txt
 Create an text file (i.e. *add_attribute.txt*) with the following attributes and manual modify them for your dataset.   
