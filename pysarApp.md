@@ -7,41 +7,38 @@ SanAndreasT356EnvD.template is a text file with option names and values. An exam
    
 ## Template
    
-    pysar.unwrapFiles    = /SanAndreasT356EnvD/PROCESS/DONE/IFG*/filt*.unw   
-    pysar.corFiles       = /SanAndreasT356EnvD/PROCESS/DONE/IFG*/filt*rlks.cor   
-    pysar.wrapFiles      = /SanAndreasT356EnvD/PROCESS/DONE/IFG*/filt*rlks.int              #optional
+    # Input Data (not needed for Miami user)
+    pysar.unwrapFiles    = /SanAndreasT356EnvD/PROCESS/DONE/IFG*/filt*.unw
+    pysar.corFiles       = /SanAndreasT356EnvD/PROCESS/DONE/IFG*/filt*rlks.cor
+    pysar.wrapFiles      = /SanAndreasT356EnvD/PROCESS/DONE/IFG*/filt*rlks.int     #optional
     pysar.geomap         = /SanAndreasT356EnvD/PROCESS/GEO/*050102-070809*/geomap*.trans
     pysar.dem.radarCoord = /SanAndreasT356EnvD/PROCESS/DONE/*050102-070809*/radar*.hgt
-    pysar.dem.geoCoord   = /SanAndreasT356EnvD/DEM/srtm1_30m.dem                            #optional
+    pysar.dem.geoCoord   = /SanAndreasT356EnvD/DEM/srtm1_30m.dem                   #optional
+
+    pysar.network.reference       = date12.list         #optional
+    pysar.network.coherenceBase   = yes                 #optional, auto for yes
+
+    pysar.subset.yx          = 1800:2000,700:800        #optional, auto/no/off for whole area
+    pysar.subset.lalo        = 31.5:32.5,130.5:131.0    #optional, auto/no/off for whole area
     
-    pysar.network.dropIfgramIndex = 7:9 15 25 26             #start from 1
-    pysar.network.dropDate        = 20080520 20090816
-    pysar.network.maxTempBaseline = 720
-    pysar.network.maxPerpBaseline = 2000
-    pysar.network.reference       = Modified_unwrapIfgram.h5
-    pysar.network.reference       = Paris.list
-    pysar.network.coherenceBase   = yes                      #search and use coherence from input
-    
-    pysar.subset.yx               = 1800:2000,700:800        #optional
-    pysar.subset.lalo             = 31.5:32.5,130.5:131.0    #optional, priority: lalo > yx
-    
-    pysar.reference.yx            = 257 , 151                #optional
-    pysar.reference.lalo          = 31.8, 130.8              #[not implemented yet]
-    pysar.reference.date          = 20090120
-    
-    pysar.troposphericDelay.method        = pyaps            #['height-correlation'] 
-    pysar.troposphericDelay.polyOrder     = 1                #for 'height-correlation' method
-    pysar.troposphericDelay.weatherModel  = ECMWF            #['ERA', 'MERRA', 'NARR'], for 'pyaps' method
-    pysar.topoError                       = yes              #['no']
-    pysar.deramp                          = plane            #['plane', 'quadratic']
-    pysar.geocode                         = yes              #['no']
+    pysar.reference.yx       = 257 , 151                #optional, auto for max coherence selection
+    pysar.reference.lalo     = 31.8, 130.8              #optional, auto for max coherence selection
+    pysar.reference.date     = 20090120                 #optional, auto for the first date
+ 
+    pysar.troposphericDelay.method        = pyaps   #[height_correlation], auto for no tropospheric correction
+    pysar.troposphericDelay.polyOrder     = 1       #for height_correlation method
+    pysar.troposphericDelay.weatherModel  = ECMWF   #[ERA, MERRA, NARR], for pyaps method
+
+    pysar.topoError = yes               #[no], auto for yes
+    pysar.deramp    = plane             #[plane, quadratic, baseline_cor, base_trop_cor], auto for no
+    pysar.geocode   = yes               #[no], auto for yes
 
    
 ## pysarApp processing chain:
 ### 1. Data Loading and Preparation   
 - Load Data   
-- Modify Network (optional)   
 - Subset (optional)   
+- Modify Network (optional)   
 - Reference in space    
 - Unwrapping Error Correction (optional)   
    
