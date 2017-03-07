@@ -40,7 +40,5 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 +  date1 = start time of dataset
 +  date2 = end time of dataset
 
-### [Google Sheet](https://docs.google.com/spreadsheets/d/186OBfDfp50vY_rfvffxb3OPVumrevIyzs_YHy3bNykc/edit#gid=0)
-
 ### Reference
 Pritchard et al., (2014), Open-source software for geodetic imaging: ROI_PAC for InSAR and pixel trakcing, pp 44-48. [PDF](http://www.geo.cornell.edu/eas/PeoplePlaces/Faculty/matt/pub/winsar/InSAR_textbook_for_web_2014.pdf)
