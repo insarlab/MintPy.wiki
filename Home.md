@@ -5,4 +5,4 @@ Github Page: [https://yunjunz.github.io/PySAR/](https://yunjunz.github.io/PySAR/
 Google Group: [https://groups.google.com/forum/#!forum/py-sar](https://groups.google.com/forum/#!forum/py-sar)   
    
 
-Simple Tutorial: [PDF](https://github.com/yunjunz/PySAR/blob/master/doc/PySAR_v1.0_tutorial.pdf)
+Documentation: [PDF](https://github.com/yunjunz/PySAR/blob/master/docs/PySAR-1.2.pdf)
