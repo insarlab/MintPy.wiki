@@ -14,7 +14,7 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 +  HEIGHT = Height of satellite (m), used in dem_error, incidence_angle, convert2mat   
 +  STARTING_RANGE = Distance from satellite to first ground pixel (m), used in incidence_angle calculation   
 +  LOOK_REF1/2 = Look angle at corner 1/2 (degree), not accurate   
-+  LAT/LON_REF1/2/3/4 = Latitude/longitude at corner 1/2/3/4 (degree), used in save_unavco, not accurate   
++  LAT/LON_REF1/2/3/4 = Latitude/longitude at corner 1/2/3/4 (degree), used in save_unavco, not accurate; number named in order of first line near/far range, last line near/far range   
 +  DATE12 = (date1)-(date2), master - slave date of interferogram in 6 digit number   
 +  DATE = Date of master scene in 6 digit number   
 +  PLATFORM = satellite/sensor name, used in Local Oscillator Drift correction for Envisat   
