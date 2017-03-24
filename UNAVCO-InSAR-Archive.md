@@ -11,24 +11,24 @@ Create an text file (i.e. *add_attribute.txt*) with the following attributes and
     beam_mode            = SM                   # S2,IW
     beam_swath           = 7
     relative_orbit       = 422
+    processing_software  = ROI_PAC
+    processing_type      = LOS_TIMESERIES
     #first_date          =                      # grab by script
     #last_date           =                      # grab by script
     #scene_footprint     =                      # grab by script
-    processing_type      = LOS_TIMESERIES
-    processing_software  = ROI_PAC
     #history             =                      # grab by script
     
     ##### UNAVCO Recommended Metadata
     frame                    = 650              # first frame number
+    atmos_correct_method     = ERA-Interim
+    post_processing_method   = PySAR
+    processing_dem           = GSI_DEHM_10m
+    unwrap_method            = SNAPHU
     #flight_direction        =                  # grab by script
     #look_direction          =                  # grab by script
     #polarization            =
     #prf                     =                  # grab by script
     #wavelength              =                  # grab by script
-    atmos_correct_method     = ERA-Interim
-    processing_dem           = GSI_DEHM_10m
-    unwrap_method            = SNAPHU
-    post_processing_method   = PySAR
     #master_platform         =            #For INTERFEROGRAM products
     #master_absolute_orbit   =            #For INTERFEROGRAM products
     #master_doppler          =            #For INTERFEROGRAM products
