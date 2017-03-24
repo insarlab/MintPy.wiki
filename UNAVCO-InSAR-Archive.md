@@ -8,8 +8,8 @@ Create an text file (i.e. *add_attribute.txt*) with the following attributes and
 
     ##### UNAVCO Required Metadata
     mission              = ALOS                 # ERS,ENV,S1,RS1,RS2,CSK,TSX,JERS,ALOS,ALOS2
-    beam_mode            = FB                   # S2,FB08,IW
-    beam_swath           = 70km
+    beam_mode            = SM                   # S2,IW
+    beam_swath           = 7
     relative_orbit       = 422
     #first_date          =                      # grab by script
     #last_date           =                      # grab by script
