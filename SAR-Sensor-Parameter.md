@@ -1,4 +1,4 @@
-Here is summary of SAR sensor parameters:
+Here is summary of SAR sensor parameters commonly used in InSAR.
 
 ## JERS   
 JERS-1 (Japan Earth Resources Satellite, nickname of Fuyo-1). Data available from 1992 - 1998.    
@@ -6,6 +6,7 @@ Information from: [ESA EO portal](https://directory.eoportal.org/web/eoportal/sa
 
     Center frequency              1.275 GHz (L-band, 23.5 cm wavelength)
     Bandwidth                     15 MHz
+    Observation Mode              StripMap
     Spatial resolution            18 m (range) x 18 m (azimuth, 3 looks)
     Swath width                   75 km
     Pulse width                   35 µs
