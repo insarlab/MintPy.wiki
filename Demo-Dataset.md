@@ -3,7 +3,7 @@ Here is some demo dataset for testing, just download and unzip it, and run the c
     cd KujuAlosAT422F650/PYSAR
     pysarApp.py KujuAlosAT422F650.template
 
-<a href="example.com" target="_blank">New Tab</a>
+<a href="https://github.com/yunjunz/PySAR/blob/master/docs/resources/vel_KujuAlosAT422F650.png" target="_blank">New Tab</a>
 + [Kuju Volcano with ALOS Asc Track 422 Frame 650](https://miami.box.com/v/pysar-demo-KujuAlosAT422F650)   
               <img src="https://github.com/yunjunz/PySAR/blob/master/docs/resources/vel_KujuAlosAT422F650.png" width="800">  
  
