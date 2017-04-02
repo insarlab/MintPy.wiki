@@ -1,7 +1,7 @@
 **Wiki**
 * [Home](https://github.com/yunjunz/PySAR/wiki)
 * [pysarApp](https://github.com/yunjunz/PySAR/wiki/pysarApp)
-* [Test Data](https://github.com/yunjunz/PySAR/wiki/Demo-Dataset)
+* [Example](https://github.com/yunjunz/PySAR/wiki/Example)
 * [File Description](https://github.com/yunjunz/PySAR/wiki/File-Descriptions)
 * [Attributes](https://github.com/yunjunz/PySAR/wiki/Attributes)
 * [Coordinate](https://github.com/yunjunz/PySAR/wiki/Coordinate)
