@@ -20,8 +20,11 @@ i.e. velocity, dem, rmse, temporal_coherence, mask
 -    timeseries.h5 = multi_dataset type, time series displacement, generated in network inversion step   
 
 ### single_dataset  
--    average_spatial_coherence.h5 = temporal mean of all spatial coherence, generated from coherence.h5 in data loading step
--    Mask.h5 = mask of non-zero amplitude pixels, generated from .unw file list in data loading step
+-    averageSpatialCoherence.h5 = temporal mean of all spatial coherence, generated from coherence.h5 in data loading step
+-    demGeo.h5 = DEM in geo coordinate, loaded from pysar.dem.geoCoord
+-    demRadar.h5 = DEM in radar coordinate, loaded from pysar.dem.radarCoord
+-    mask.h5 = mask of non-zero amplitude pixels, generated from .unw file list in data loading step
+-    maskTempCoh.h5 = mask of high temporal coherent pixels, generated from temporalCoherence.h5 with threshold (default=0.7)
 -    velocity.h5 = single_dataset type, Line-Of-Sight (LOS) velocity, generated in time series inversion step  
 
 ### ROI_PAC files
@@ -38,7 +41,7 @@ i.e. velocity, dem, rmse, temporal_coherence, mask
 
 
 ## Suffixes  
--    *_demCor = DEM error correction in time series domain  
+-    *_demErr = DEM error correction in time series domain  
 -    *_ex = date(s) have been dropped  
 -    *_ECMWF/MERRA/NARR = tropospheric correction using PyAPS, name is the weather re-analysis data used to estimate the tropospheric phase delay  
 -    *_plane/quadratic/... = phase ramp removal  
