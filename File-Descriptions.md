@@ -25,6 +25,7 @@ i.e. velocity, dem, rmse, temporal_coherence, mask
 -    demRadar.h5 = DEM in radar coordinate, loaded from pysar.dem.radarCoord
 -    mask.h5 = mask of non-zero amplitude pixels, generated from .unw file list in data loading step
 -    maskTempCoh.h5 = mask of high temporal coherent pixels, generated from temporalCoherence.h5 with threshold (default=0.7)
+-    temporalCoherence.h5 = temporal coherence, generated from the inversion of network of interferograms to timeseries
 -    velocity.h5 = single_dataset type, Line-Of-Sight (LOS) velocity, generated in time series inversion step  
 
 ### ROI_PAC files
