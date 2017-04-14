@@ -35,6 +35,8 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 +  FILE_TYPE = file type, velocity, timeseries, interferograms, etc.; for non-HDF5 file, it's the file extension name.  
 +  PROCESSOR = InSAR processor, i.e. isce, roipac, gamma
 +  P_BASELINE_TIMESERIES = timeseries of perpendicular baseline
++  P_BASELINE_TOP_TIMESERIES = timeseries of perpendicular baseline at top of interferogram
++  P_BASELINE_BOTTOM_TIMESERIES = timeseries of perpendicular baseline at bottom of interferogram
 +  UNIT = data unit, i.e. m, m/yr, radian, and 1 for file without unit, such as coherence
 +  ref_x/y/lat/lon = column/row/latitude/longitude of reference point
 +  ref_date = reference date
