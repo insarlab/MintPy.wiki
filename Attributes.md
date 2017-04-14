@@ -21,7 +21,6 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 ### Optional attributes from [ROI_PAC](http://www.geo.cornell.edu/eas/PeoplePlaces/Faculty/matt/pub/winsar/InSAR_textbook_for_web_2014.pdf)
 +  ANTENNA_SIDE = -1 for right looking radar, used in save_unavco
 +  AZIMUTH_PIXEL_SIZE = Azimuth pixel size at orbital altitude (multiply by Re/(Re+h) for ground size (m), where Re is the local earth radius), used in baseline_error/trop and multilook.   
-+  DATE = Date of master scene in 6 digit number, used in save_kml/roipac (optional)   
 +  HEADING = Spacecraft heading at peg point (degree), used in asc_desc, los2enu   
 +  LAT/LON_REF1/2/3/4 = Latitude/longitude at corner 1/2/3/4 (degree), used in save_unavco, not accurate; number named in order of first line near/far range, last line near/far range   
 +  LOOK_REF1/2 = Look angle at corner 1/2 (degree), not accurate (optional)   
