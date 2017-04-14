@@ -18,7 +18,7 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 +  P_BASELINE_TOP_HDR = Perpendicular baseline at top of interferogram (m), used in _network, _pysar_utilities   
 +  P_BASELINE_BOTTOM_HDR = Perpendicular baseline at bottom of interferogram (m), used in _network, _pysar_utilities   
    
-### Optional attributes from ROI_PAC
+### Optional attributes from [ROI_PAC](http://www.geo.cornell.edu/eas/PeoplePlaces/Faculty/matt/pub/winsar/InSAR_textbook_for_web_2014.pdf)
 +  ANTENNA_SIDE = -1 for right looking radar, used in save_unavco
 +  AZIMUTH_PIXEL_SIZE = Azimuth pixel size at orbital altitude (multiply by Re/(Re+h) for ground size (m), where Re is the local earth radius), used in baseline_error/trop and multilook.   
 +  DATE = Date of master scene in 6 digit number, used in save_kml/roipac (optional)   
