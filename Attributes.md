@@ -37,11 +37,14 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 +  P_BASELINE_TOP_TIMESERIES = timeseries of perpendicular baseline at top of interferogram
 +  P_BASELINE_BOTTOM_TIMESERIES = timeseries of perpendicular baseline at bottom of interferogram
 +  UNIT = data unit, i.e. m, m/yr, radian, and 1 for file without unit, such as coherence
-+  ref_x/y/lat/lon = column/row/latitude/longitude of reference point
-+  ref_date = reference date
-+  subest_x0/y0/x1/y1 = start/end column/row number of subset in the original coverage
 +  date1 = start time of dataset
 +  date2 = end time of dataset
++  drop_date = 
++  drop_ifgram = yes or no, drop this interferogram or not for unwrapIfgram.h5, coherence.h5 etc.
++  ref_date = reference date
++  ref_x/y/lat/lon = column/row/latitude/longitude of reference point
++  subest_x0/y0/x1/y1 = start/end column/row number of subset in the original coverage
+
 
 
 ### Reference
