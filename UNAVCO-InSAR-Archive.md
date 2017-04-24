@@ -17,7 +17,7 @@ Create an text file (i.e. *add_attribute.txt*) with the following attributes and
     #last_date           =                      # grab by script
     #scene_footprint     =                      # grab by script
     #history             =                      # grab by script
-    frame                    = 650              # first frame number, need in file name
+    frame                = 650                  # first frame number, need in file name
     
     ##### UNAVCO Recommended Metadata
     atmos_correct_method     = ERA-Interim
