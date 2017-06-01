@@ -6,6 +6,7 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 +  WIDTH = number of columns  
 +  X/Y_STEP = Ground resolution in degree in Longitude/latitude direction, for geocoded product   
 +  X/Y_FIRST = Longitude/latitude in degree of the first pixel - Upper left corner, for geocoded product
++  LAT/LON_REF1/2/3/4 = Latitude/longitude at corner 1/2/3/4 (degree), used in save_unavco, PyAPS (DEM file in radar coord), not accurate; number named in order of first line near/far range, last line near/far range   
 +  WAVELENGTH = Radar wavelength (m)    
 +  RANGE_PIXEL_SIZE = Slant range pixel size (search for pixel_ratio to convert to ground size, in m), used in dem_error, incidence_angle, multilook, transect.   
 +  EARTH_RADIUS = Best fitting spheroid radius (m), used in dem_error, incidence_angle, convert2mat   
@@ -22,7 +23,6 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 +  ANTENNA_SIDE = -1 for right looking radar, used in save_unavco
 +  AZIMUTH_PIXEL_SIZE = Azimuth pixel size at orbital altitude (multiply by Re/(Re+h) for ground size (m), where Re is the local earth radius), used in baseline_error/trop and multilook.   
 +  HEADING = Spacecraft heading at peg point (degree), used in asc_desc, los2enu   
-+  LAT/LON_REF1/2/3/4 = Latitude/longitude at corner 1/2/3/4 (degree), used in save_unavco, not accurate; number named in order of first line near/far range, last line near/far range   
 +  LOOK_REF1/2 = Look angle at corner 1/2 (degree), not accurate (optional)   
 +  PRF = Pulse repetition frequency (Hz), used in save_unavco   
 +  H_BASELINE_RATE_HDR = Rate of change of horizontal baseline as a function of line number (linear term), used in _pysar_utilities   
