@@ -5,7 +5,7 @@ There are 3 types of HDF5 file structures used in PySAR:
 -    multi_group (**Ngroup-1dset-1atr**) = multiple groups with one dataset and one attribute dict per group  
 i.e. interferograms, coherence, wrapped, snaphu_connect_component
 -    multi_dataset (**1group-Ndset-1atr**) = one group with multiple dataset and one attribute dict per group   
-i.e. timeseries
+i.e. timeseries, geometry
 -    single_dataset (**1group-1dset-1atr**) = one group with one dataset and one attribute dict per group  
 i.e. velocity, dem, rmse, temporal_coherence, mask
 
@@ -18,6 +18,16 @@ i.e. velocity, dem, rmse, temporal_coherence, mask
 
 ### multi_dataset  
 -    timeseries.h5 = multi_dataset type, time series displacement, generated in network inversion step   
+-    geometryRadar/Geo.h5 = multi_dataset type, geometry file for dataset, including the following info:   
+    /geometry/latitude/      #for geometryRadar.h5 only, from ISCE/Doris lookup table.   
+    /geometry/longitude/     #for geometryRadar.h5 only, from ISCE/Doris lookup table.    
+    /geometry/rangeCoord/    #for geometryGeo.h5 only, from ROI_PAC/Gamma lookup table.    
+    /geometry/azimuthCoord/  #for geometryGeo.h5 only, from ROI_PAC/Gamma lookup table.   
+    /geometry/height/    
+    /geometry/incidenceAngle/    
+    /geometry/headingAngle/    
+    /geometry/incidenceAngle/    
+
 
 ### single_dataset  
 -    averageSpatialCoherence.h5 = temporal mean of all spatial coherence, generated from coherence.h5 in data loading step
