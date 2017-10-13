@@ -35,6 +35,7 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 +  FILE_PATH = absolute file path   
 +  INSAR_PROCESSOR = InSAR processor, roipac, gamma, isce, etc.   
 +  PROCESSOR = processing software, i.e. isce, roipac, gamma
++  DATA_TYPE = data type, i.e. float32, int16, etc., for isce product read using GDAL
 +  P_BASELINE_TIMESERIES = timeseries of perpendicular baseline
 +  P_BASELINE_TOP_TIMESERIES = timeseries of perpendicular baseline at top of interferogram
 +  P_BASELINE_BOTTOM_TIMESERIES = timeseries of perpendicular baseline at bottom of interferogram
