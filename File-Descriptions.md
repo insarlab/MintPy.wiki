@@ -28,7 +28,6 @@ i.e. velocity, dem, rmse, temporal_coherence, mask
     /geometry/incidenceAngle/    
     /geometry/headingAngle/    
     /geometry/rangeDistance/   
-    /geometry/perpBaseline/    
 
 
 ### single_dataset  
