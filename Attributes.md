@@ -18,6 +18,7 @@ If using ROI_PAC as InSAR processor, both "baseline parameter RSC" file (i.e. *1
 +  ORBIT_DIRECTION = ascending, or descending   
 +  P_BASELINE_TOP_HDR = Perpendicular baseline at top (first line) of interferogram (m), used in _network, _pysar_utilities   
 +  P_BASELINE_BOTTOM_HDR = Perpendicular baseline at bottom (last line) of interferogram (m), used in _network, _pysar_utilities   
++  ALOOKS/RLOOKS = multilook number in azimuth/range direction, used in weighted network inversion.
    
 ### Optional attributes from [ROI_PAC](http://www.geo.cornell.edu/eas/PeoplePlaces/Faculty/matt/pub/winsar/InSAR_textbook_for_web_2014.pdf)
 +  ANTENNA_SIDE = -1 for right looking radar, used in save_unavco
