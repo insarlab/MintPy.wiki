@@ -19,14 +19,16 @@ i.e. velocity, dem, rmse, temporal_coherence, mask
 ### multi_dataset  
 -    timeseries.h5 = multi_dataset type, time series displacement, generated in network inversion step   
 -    geometryRadar/Geo.h5 = multi_dataset type, geometry file for dataset, including the following info:   
-    /geometry/latitude/      #for geometryRadar.h5 only, from ISCE/Doris lookup table.   
-    /geometry/longitude/     #for geometryRadar.h5 only, from ISCE/Doris lookup table.    
-    /geometry/rangeCoord/    #for geometryGeo.h5 only, from ROI_PAC/Gamma lookup table.    
-    /geometry/azimuthCoord/  #for geometryGeo.h5 only, from ROI_PAC/Gamma lookup table.   
-    /geometry/height/    
+   
+    /geometry/latitude/      #for geometryRadar.h5 only, from ISCE/Doris lookup table    
+    /geometry/longitude/     #for geometryRadar.h5 only, from ISCE/Doris lookup table      
+    /geometry/rangeCoord/    #for geometryGeo.h5 only, from ROI_PAC/Gamma lookup table       
+    /geometry/azimuthCoord/  #for geometryGeo.h5 only, from ROI_PAC/Gamma lookup table     
+    /geometry/height/     
     /geometry/incidenceAngle/    
     /geometry/headingAngle/    
-    /geometry/incidenceAngle/    
+    /geometry/rangeDistance/   
+    /geometry/perpBaseline/    
 
 
 ### single_dataset  
