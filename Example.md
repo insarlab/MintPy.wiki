@@ -11,11 +11,11 @@ Here is some demo dataset for testing, just download and unzip it, and run the c
 
   By default, it's using ROI_PAC product in radar coordinate in ROIPAC/RADAR folder; if you want to try PySAR with geo coordinate ROI_PAC product in ROIPAC/GEO folder, edit "Data Loading" part in template file: comment out the "RADAR COORD ROIPAC PRODUCTS" part and un-comment "GEO COORD ROIPAC PRODUCTS" part, and re-run pysarApp.py    
 
-  To improve your time series processing, read the full template file pysarApp_template.txt in PYSAR folder, adjust option, and re-run pysarApp.py to update your time series result.    
+  To improve your time series processing, read the full template file **_pysarApp_template.txt_** in PYSAR folder, adjust option values, and re-run pysarApp.py to update your time series result.    
 
       pysarApp.py     
 
-   Check the auto plotted figures in PYSAR/PIC folder, and modify the plotting parameters to adjust your plotting, and re-run the plotting script:   
+  Check the auto plotted figures in PYSAR/PIC folder, and modify the plotting parameters to adjust your plotting, and re-run the plotting script to update your plotting result:   
 
       ./plot_pysarApp.sh
 
