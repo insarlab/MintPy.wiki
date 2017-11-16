@@ -21,4 +21,4 @@ Here is some demo dataset for testing, just download and unzip it, and run the c
 
 
 ### Reference
-Yunjun, Z., Amelung F., Aoki Y., (2016). Poster: A time series InSAR survey of volcanic deformation in Kyushu, SW Japan with JERS and ALOS data (G51B-1113). AGU Fall Meeting 2016, Dec 12-16, 2016, San Francisco, CA, USA.
+Yunjun, Z., Amelung F., Aoki Y., (2016). Poster: A time series InSAR survey of volcanic deformation in Kyushu, SW Japan with JERS and ALOS data (G51B-1113). AGU Fall Meeting 2016, Dec 12-16, 2016, San Francisco, CA, USA. [PDF](https://yunjunzhang.files.wordpress.com/2015/01/yunjun_2016_agu.pdf)
