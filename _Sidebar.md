@@ -1,10 +1,10 @@
-**Wiki**
+**Welcome**
 * [Home](https://github.com/yunjunz/PySAR/wiki)
 * [Example](https://github.com/yunjunz/PySAR/wiki/Example)
 * [pysarApp](https://github.com/yunjunz/PySAR/wiki/pysarApp)
 * [Bibliography](https://github.com/yunjunz/PySAR/wiki/Bibliography)       
 
-**Structure**
+**Software Design**
 * [Attributes](https://github.com/yunjunz/PySAR/wiki/Attributes)
 * [Coordinate](https://github.com/yunjunz/PySAR/wiki/Coordinate)
 * [DEM](https://github.com/yunjunz/PySAR/wiki/DEM)
