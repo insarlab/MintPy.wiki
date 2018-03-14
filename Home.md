@@ -7,4 +7,4 @@ Google Group: [https://groups.google.com/forum/#!forum/py-sar](https://groups.go
    
 Workshop 2017: [PDF](https://github.com/yunjunz/PySAR/blob/master/docs/workshop2017Miami.pdf)
 
-Documentation: [PDF](https://github.com/yunjunz/PySAR/blob/master/docs/Manual-1.2.0_201708.pdf)
+Documentation: [PDF](https://github.com/yunjunz/PySAR/blob/master/docs/Manual-1.3_201803.pdf)
