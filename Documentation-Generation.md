@@ -1,1 +1,4 @@
-We use Doxygen to generate the API documentation automatically. 
+We use Doxygen to generate the API documentation automatically.     
+
+
+Install Doxygen following [link](https://www.stack.nl/~dimitri/doxygen/download.html).
