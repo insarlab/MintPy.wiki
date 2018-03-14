@@ -1,0 +1,1 @@
+We use Doxygen to generate the API documentation automatically. 
