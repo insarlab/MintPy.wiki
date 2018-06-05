@@ -14,4 +14,4 @@
 **Output**
 * [Google Earth](https://github.com/yunjunz/PySAR/wiki/Google-Earth)
 * [UNAVCO](https://github.com/yunjunz/PySAR/wiki/UNAVCO-InSAR-Archive)
-* [Web Viewer](https://github.com/yunjunz/PySAR/wiki/Web-Viewer)
+* [InSAR Viewer](https://github.com/yunjunz/PySAR/wiki/InSAR-Viewer)
