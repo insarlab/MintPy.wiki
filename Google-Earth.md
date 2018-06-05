@@ -3,6 +3,6 @@ PySAR use [pyKML](https://pythonhosted.org/pykml/) module to output files into [
     save_kml.py geo_velocity_masked.h5 -c jet_r -u cm --ylim -2.5 0.5 --cbar-height 2000    
    
 
-  <img src="https://github.com/yunjunz/PySAR/blob/master/docs/resources/vel_KujuAlosAT422F650_GoogleEarth.png" width="500">   
+  <img src="https://github.com/yunjunz/PySAR/blob/master/docs/resources/vel_KujuAlosAT422F650_GoogleEarth.jpg" width="500">   
 
 * [Download KMZ file](https://github.com/yunjunz/PySAR/blob/master/docs/resources/vel_KujuAlosAT422F650.kmz)
