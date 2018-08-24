@@ -1,13 +1,13 @@
 Here is some demo dataset for testing, just [download](https://miami.box.com/v/pysar-demo-KujuAlosAT422F650) and unzip it, and run the command below:   
 
-    cd $PROJECT_NAME/PYSAR
-    pysarApp.py $PROJECT_NAME_template.txt
+    cd ${PROJECT_NAME}/PYSAR
+    pysarApp.py ${PROJECT_NAME}.txt
 
 + **Kuju Volcano with ALOS Asc Track 422 Frame 650** - [Link to Download Data](https://miami.box.com/v/pysar-demo-KujuAlosAT422F650)   
               <img src="https://github.com/yunjunz/PySAR/blob/master/docs/resources/vel_KujuAlosAT422F650.jpg" width="800">  
 
       cd KujuAlosAT422F650/PYSAR
-      pysarApp.py KujuAlosAT422F650_template.txt
+      pysarApp.py KujuAlosAT422F650.txt
 
   pysarApp.py reads this custom template and update the corresponding options in the default full template file **_pysarApp_template.txt_** (generated automatically by PySAR whenever you run pysarApp.py; if it already exists, the existing one will be used). Then it runs through the whole processing chain step by step. You can modify the parameters, method for tropospheric delay correction etc. by changing the option value in pysarApp_template.txt, and re-run pysarApp.py to update your processing; and re-do this on and on until you are happy with your result. If no pysarApp_template.txt found, you can generate it with default values using the command below, all options are documented inside the file:    
 
