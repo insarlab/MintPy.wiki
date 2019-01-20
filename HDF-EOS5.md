@@ -6,5 +6,5 @@ We use a filename convension inheritated from [UNAVCO InSAR Archive format](http
 
 \<SAT>\_\<SW>\_\<RELORB>\_\<FRAME1>(\_\<FRAME2>)\_\<DATE1>\_\<DATE2>(\_\<SUB>).he5
 
-E.g. S1_IW1_128_0000_20141213-20170928_0000_00000.he5
+E.g. S1_IW12_128_0593_0597_20141213_20170928.he5
 
