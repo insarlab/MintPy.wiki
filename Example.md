@@ -1,11 +1,13 @@
-Here is some demo dataset for testing, just [download](https://miami.box.com/v/pysar-demo-KujuAlosAT422F650) and unzip it, and run the command below:   
+Run the following command to test the demo datasets:   
 
     cd ${PROJECT_NAME}/PYSAR
     pysarApp.py ${PROJECT_NAME}.txt
 
-+ **Kuju Volcano with ALOS Asc Track 422 Frame 650** - [Link to Download Data](https://miami.box.com/v/pysar-demo-KujuAlosAT422F650)   
++ **Kuju Volcano with ALOS Asc Track 422 Frame 650**    
               <img src="https://github.com/yunjunz/PySAR/blob/master/docs/resources/vel_KujuAlosAT422F650.jpg" width="800">  
 
+      wget https://zenodo.org/record/2557863/files/KujuAlosAT422F650.tar.xz
+      tar -xJf KujuAlosAT422F650.tar.xz
       cd KujuAlosAT422F650/PYSAR
       pysarApp.py KujuAlosAT422F650.txt
 
