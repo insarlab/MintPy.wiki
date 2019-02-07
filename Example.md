@@ -8,7 +8,7 @@ Run the following command to test the demo datasets:
     
 
       wget https://zenodo.org/record/2558549/files/FernandinaSenDT128.tar.xz
-      tar -xJf FernandinaSenDT128.tar.xz
+      tar -xvJf FernandinaSenDT128.tar.xz
       cd FernandinaSenDT128/PYSAR
       pysarApp.py FernandinaSenDT128.txt     
 
@@ -21,7 +21,7 @@ Run the following command to test the demo datasets:
 + **Kuju volcano, Kyushu, Japan with ALOS-1 ascending track 422 frame 650 ([Zenodo](https://zenodo.org/record/2557863); ~240M in size)**    
 
       wget https://zenodo.org/record/2557863/files/KujuAlosAT422F650.tar.xz
-      tar -xJf KujuAlosAT422F650.tar.xz
+      tar -xvJf KujuAlosAT422F650.tar.xz
       cd KujuAlosAT422F650/PYSAR
       pysarApp.py KujuAlosAT422F650.txt     
 
