@@ -4,13 +4,21 @@ Run the following command to test the demo datasets:
     pysarApp.py ${PROJECT_NAME}.txt
 
 
-+ **Fernandina volcano with Sentinel-1 descending track 128 (Galápagos, Ecuador; ~750M in size)**  
++ **Fernandina volcano, Galápagos, Ecuador with Sentinel-1 descending track 128 ([Zenodo](https://zenodo.org/record/2558549); ~750M in size)**  
     
+
+      wget https://zenodo.org/record/2558549/files/FernandinaSenDT128.tar.xz
+      tar -xJf FernandinaSenDT128.tar.xz
+      cd FernandinaSenDT128/PYSAR
+      pysarApp.py FernandinaSenDT128.txt     
+
+
 <p align="center">
   <img width="650" src="https://yunjunzhang.files.wordpress.com/2019/02/fernandinasendt128_poi-2.jpg">
 </p>    
 
-+ **Kuju volcano with ALOS-1 ascending track 422 frame 650 (Kyushu, Japan; ~240M in size)**    
+
++ **Kuju volcano, Kyushu, Japan with ALOS-1 ascending track 422 frame 650 ([Zenodo](https://zenodo.org/record/2557863); ~240M in size)**    
 
       wget https://zenodo.org/record/2557863/files/KujuAlosAT422F650.tar.xz
       tar -xJf KujuAlosAT422F650.tar.xz
