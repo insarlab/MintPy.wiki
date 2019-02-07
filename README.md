@@ -22,7 +22,7 @@ PySAR reads a stack of interferograms (unwrapped interferograms, coherence, wrap
     pysarApp.py -H   #see the default template options with explanation.   
     pysarApp.py -g   #generate a default template file and see the detailed settings.   
 
-#### Example: [Fernandina volcano with Sentinel-1 data](https://github.com/yunjunz/PySAR/wiki/Example) (750M in size)
+#### [Example](https://github.com/yunjunz/PySAR/wiki/Example): Fernandina volcano, Galápagos with Sentinel-1 data    
 
     wget https://zenodo.org/record/2558549/files/FernandinaSenDT128.tar.xz
     tar -xvJf FernandinaSenDT128.tar.xz
@@ -35,19 +35,17 @@ PySAR reads a stack of interferograms (unwrapped interferograms, coherence, wrap
 
 Inside pysarApp.py, it reads the unwrapped interferograms, references all of them to the same coherent pixel (reference point), calculates the phase closure and estimates the unwrapping errors (if it has been asked for), inverts the network of interferograms into time-series, calculates a parameter called "temporal coherence" which can be used to evaluate the quality of inversion, corrects local oscillator drift (for Envisat only), corrects stratified tropospheric delay (using pyaps or phase-elevation-ratio approach), removes phase ramps (if it has been asked for), corrects DEM error,... and finally estimates the velocity.   
 
-Check **./PIC** folder for auto-generated figures. More details about this test data are in [here](https://github.com/yunjunz/PySAR/wiki/Example).    
+Check **./PIC** folder for auto-generated figures. More details about this test data are in [here](https://github.com/yunjunz/PySAR/wiki/Example).     
 
-Use info.py to check the HDF5 file structure and metadata.    
+#### Some useful scripts for information and visualization:   
 
-Use the following scripts for more visualization options:   
-
+    info.py                    #check HDF5 file structure and metadata
     view.py                    #2D map view
     tsview.py                  #1D point time-series (interactive)   
     transect.py                #1D profile (interactive)
     plot_coherence_matrix.py   #plot coherence matrix for one pixel (interactive)
     plot_network.py            #plot network configuration of the dataset    
     save_kml.py                #generate Google Earth KMZ file in raster image
-    generate_kmz_timeseries.py #generate Google Earth KMZ file in points with time-series (interactive)
      
 #### Build your own processing recipe   
 
