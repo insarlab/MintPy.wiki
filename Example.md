@@ -4,7 +4,7 @@ Run the following command to test the demo datasets:
     pysarApp.py ${PROJECT_NAME}.txt
 
 
-+ **Fernandina volcano, Galápagos, Ecuador with Sentinel-1 descending track 128 ([Zenodo](https://zenodo.org/record/2558549); ~750M in size)**  
++ **Fernandina volcano, Galápagos, Ecuador with Sentinel-1 descending track 128** ([Zenodo](https://zenodo.org/record/2558549); ~750M in size)  
     
 
       wget https://zenodo.org/record/2558549/files/FernandinaSenDT128.tar.xz
@@ -18,7 +18,7 @@ Run the following command to test the demo datasets:
 </p>    
 
 
-+ **Kuju volcano, Kyushu, Japan with ALOS-1 ascending track 422 frame 650 ([Zenodo](https://zenodo.org/record/2557863); ~240M in size)**    
++ **Kuju volcano, Kyushu, Japan with ALOS-1 ascending track 422 frame 650** ([Zenodo](https://zenodo.org/record/2557863); ~240M in size)    
 
       wget https://zenodo.org/record/2557863/files/KujuAlosAT422F650.tar.xz
       tar -xvJf KujuAlosAT422F650.tar.xz
