@@ -14,7 +14,7 @@ Run the following command to test the demo datasets:
 
 
 <p align="center">
-  <img width="650" src="https://yunjunzhang.files.wordpress.com/2019/02/fernandinasendt128_poi-2.jpg">
+  <img width="650" src="https://yunjunzhang.files.wordpress.com/2019/02/fernandinasendt128_poi-3.jpg">
 </p>    
 
 
