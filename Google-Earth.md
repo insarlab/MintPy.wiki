@@ -1,4 +1,4 @@
-PySAR use [pyKML](https://pythonhosted.org/pykml/) module to output files into [Google Earth](https://www.google.com/earth/) KML/KMZ format as point or raster image. Below are screenshots of the displacement time-series and average velocity of [Fernandina volcano, Galápagos, Ecuador estimated from Sentinel-1 data](https://github.com/yunjunz/PySAR/wiki/Example).    
+PySAR use [pyKML](https://pythonhosted.org/pykml/) module to output files into [Google Earth](https://www.google.com/earth/) KML/KMZ format as point or raster image. Below are screenshots of the displacement time-series and average velocity of [Fernandina volcano estimated from Sentinel-1 data](https://github.com/yunjunz/PySAR/wiki/Example).    
       
 + **Displacement time-series** ([download KMZ file](https://miami.box.com/v/FernandinaSenDT128TS))     
    
