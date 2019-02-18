@@ -4,17 +4,17 @@ Run the following command to test the demo datasets:
     pysarApp.py ${PROJECT_NAME}.txt
 
 
-+ **Fernandina volcano, Galápagos, Ecuador with Sentinel-1 descending track 128** ([Zenodo](https://zenodo.org/record/2562349); ~750M in size)  
++ **Fernandina volcano, Galápagos, Ecuador with Sentinel-1 descending track 128** ([Zenodo](https://zenodo.org/record/2571980); ~750M in size)  
     
 
-      wget https://zenodo.org/record/2562349/files/FernandinaSenDT128.tar.xz
+      wget https://zenodo.org/record/2571980/files/FernandinaSenDT128.tar.xz
       tar -xvJf FernandinaSenDT128.tar.xz
       cd FernandinaSenDT128/PYSAR
       pysarApp.py FernandinaSenDT128.txt     
 
 
-<p align="center">
-  <img width="650" src="https://yunjunzhang.files.wordpress.com/2019/02/fernandinasendt128_poi-3.jpg">
+<p align="left">
+  <img width="650" src="https://github.com/yunjunz/PySAR/blob/master/docs/resources/images/FernandinaSenDT128_POI.jpg">
 </p>    
 
 
@@ -25,8 +25,8 @@ Run the following command to test the demo datasets:
       cd KujuAlosAT422F650/PYSAR
       pysarApp.py KujuAlosAT422F650.txt     
 
-<p align="center">
-  <img width="650" src="https://yunjunzhang.files.wordpress.com/2018/06/vel_kujualosat422f650.jpg">
+<p align="left">
+  <img width="650" src="https://github.com/yunjunz/PySAR/blob/master/docs/resources/images/KujuAlosAT422F650_vel.jpg">
 </p>    
 
   pysarApp.py reads this custom template and update the corresponding options in the default full template file **_pysarApp_template.txt_** (generated automatically by PySAR whenever you run pysarApp.py; if it already exists, the existing one will be used). Then it runs through the whole processing chain step by step. You can modify the parameters, method for tropospheric delay correction etc. by changing the option value in pysarApp_template.txt, and re-run pysarApp.py to update your processing; and re-do this on and on until you are happy with your result. If no pysarApp_template.txt found, you can generate it with default values using the command below, all options are documented inside the file:    
