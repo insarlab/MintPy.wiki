@@ -43,5 +43,5 @@ Run the following command to test the demo datasets:
    
 
 ### Reference
-* Zhang Yunjun. (2017). InSAR Stack of KujuAlosAT422F650 (Version 1.1.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2557863
-* Yunjun, Zhang. (2019). InSAR Stack of FernandinaSenDT128 (Version 1.0.3) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2596744
+* Zhang Yunjun. (2017). InSAR Stack of Kuju volcano in Kyushu, Japan from ALOS-1 (Version 1.1.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2557863
+* Yunjun, Zhang. (2019). InSAR Stack of Fernandina volcano in Galápagos, Ecuador from Sentinel-1 (Version 1.0.3) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2596744
