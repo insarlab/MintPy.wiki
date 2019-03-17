@@ -4,10 +4,10 @@ Run the following command to test the demo datasets:
     pysarApp.py ${PROJECT_NAME}.txt
 
 
-+ **Fernandina volcano, Galápagos, Ecuador with Sentinel-1 descending track 128** ([Zenodo](https://zenodo.org/record/2571980); ~750M in size)  
++ **Fernandina volcano, Galápagos, Ecuador with Sentinel-1 descending track 128** ([Zenodo](https://zenodo.org/record/2596744); ~750M in size)  
     
 
-      wget https://zenodo.org/record/2571980/files/FernandinaSenDT128.tar.xz
+      wget https://zenodo.org/record/2596744/files/FernandinaSenDT128.tar.xz
       tar -xvJf FernandinaSenDT128.tar.xz
       cd FernandinaSenDT128/PYSAR
       pysarApp.py FernandinaSenDT128.txt     
@@ -43,6 +43,5 @@ Run the following command to test the demo datasets:
    
 
 ### Reference
-* Yunjun, Z., Amelung F., Aoki Y., (2016). Poster: A time series InSAR survey of volcanic deformation in Kyushu, SW Japan with JERS and ALOS data (G51B-1113). AGU Fall Meeting 2016, Dec 12-16, 2016, San Francisco, CA, USA. [PDF](https://yunjunzhang.files.wordpress.com/2015/01/yunjun_2016_agu.pdf)    
-* Zhang Yunjun. (2017). InSAR Stack of KujuAlosAT422F650 (Version 2) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2557863
-* Yunjun, Zhang. (2019). InSAR Stack of FernandinaSenDT128 (Version 3) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2571980
+* Zhang Yunjun. (2017). InSAR Stack of KujuAlosAT422F650 (Version 1.1.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2557863
+* Yunjun, Zhang. (2019). InSAR Stack of FernandinaSenDT128 (Version 1.0.3) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2596744
