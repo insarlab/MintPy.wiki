@@ -16,10 +16,10 @@ pysarApp.py ${PYSAR_HOME}/examples/input_files/FernandinaSenDT128.txt
   <img width="650" src="https://github.com/yunjunz/PySAR/blob/master/docs/resources/images/FernandinaSenDT128_POI.jpg">
 </p>     
 
-#### The 2008 Wells, Nevada earthquake from Envisat with Gamma ([Zenodo](https://zenodo.org/record/2603396); ~280M in size)    
+#### The 2008 Wells, Nevada earthquake from Envisat with Gamma ([Zenodo](https://zenodo.org/record/2613771); ~280M in size)    
 
 ```
-wget https://zenodo.org/record/2603396/files/WellsEnvD2T399.tar.xz
+wget https://zenodo.org/record/2613771/files/WellsEnvD2T399.tar.xz
 tar -xvJf WellsEnvD2T399.tar.xz
 cd WellsEnvD2T399/PYSAR
 pysarApp.py ${PYSAR_HOME}/examples/input_files/WellsEnvD2T399.txt
@@ -52,5 +52,5 @@ Check the auto plotted figures in **PYSAR/PIC** folder, and modify the plotting 
 
 ### Reference
 * Zhang Yunjun, & Falk Amelung. (2019). InSAR Stack of Fernandina volcano in Galápagos, Ecuador from Sentinel-1 (Version 1.0.3) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2596744
-* Sang-Hoon Hong, Zhang Yunjun, & Falk Amelung. (2019). InSAR Stack of the 2008 Wells, Nevada earthquake from Envisat (Version 1.0.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2603396
+* Sang-Hoon Hong, Zhang Yunjun, & Falk Amelung. (2019). InSAR Stack of the 2008 Wells, Nevada earthquake from Envisat (Version 1.0.1) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2613771
 * Zhang Yunjun, Falk Amelung, & Yosuke Aoki. (2017). InSAR Stack of Kuju volcano in Kyushu, Japan from ALOS-1 (Version 1.1.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.2557863
