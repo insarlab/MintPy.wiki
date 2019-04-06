@@ -10,7 +10,7 @@ E.g. S1_IW12_128_0593_0597_20141213_20170928.he5
 
   | Items     | Descriptions | Values |
   | --------- | ------------ | -------|
-  | \<SAT>    | Mission name | ERS, ENV, S1, RS1, RS2, CSK, TSC, JERS, ALOS, ALOS2, NISAR |
+  | \<SAT>    | Mission name | ERS, ENV, S1, RS1, RS2, CSK, TSX, JERS, ALOS, ALOS2, NISAR |
   | \<SW>     | Beam mode with swath number   | SM2 (for ENV), IW3 (for S1) |
   | \<RELORB> | Relative orbit (track) number | 3 digits with zero padding  |
   | \<FRAME1> | Start frame number | 4 digits with zero padding  |
