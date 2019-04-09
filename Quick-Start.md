@@ -1,1 +1,0 @@
-With an example dataset, show a quick running example with PySAR, using Jupyter Notebook or Lab.
