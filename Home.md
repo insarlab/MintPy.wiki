@@ -9,4 +9,4 @@
 
 + [Google Earth KMZ file](https://github.com/insarlab/PySAR/wiki/Google-Earth)       
 
-+ [Presentation on parallel computing by David Grossman](https://github.com/2gotgrossman/dask-rsmas-presentation)
++ [parallel computing using Dask](https://github.com/2gotgrossman/dask-rsmas-presentation) - presentation by David Grossman
