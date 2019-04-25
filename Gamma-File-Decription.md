@@ -1,12 +1,14 @@
-**Basically, in GAMMA, we can name the file in any "nickname" if we want. But, there are also some common habits to name different type of files to make non-GAMMA guys readable, which is very similar like other softwares but not absolutely same.Here will introduce some common names of GAMMA-based files from SLC step to Unwrapping step.**    
-   
-*ps:  GAMMA software has several modules: MSP, ISP, DIFF&GEO, IPTA. MSP for focusing,  ISP for interferometry, DIFF&GEO for DInSAR and gecoding, IPTA mainly for TS-InSAR (conventional PS and SBAS).*  
-  
-****************************MSP****************************  
-          (skipped here)  
-****************************ISP****************************  
-*.slc    (same thing as roi_pac)  
-*.slc.par  (parameters' file about orbit, width, length, time, ... But parameters in *.par file is far less than *.rsc file)  
+GAMMA allows the user to name the file in any "nickname". Even so, there are also some common habits to name different type of files to make it more readable for non-GAMMA users, similar to other software. Here we introduce some common names of GAMMA-based files from SLC step to Unwrapping step.    
+
+We organize them based on GAMMA modules:
++ `MSP` for focusing (skipped here)
++ `ISP` for interferometry
++ `DIFF&GEO` for DInSAR and geocoding
++ `IPTA` mainly for TS-InSAR (conventional PS and SBAS).
+
++ ISP
+   - *.slc    (same thing as roi_pac)  
+   - *.slc.par  (parameters' file about orbit, width, length, time, ... But parameters in *.par file is far less than *.rsc file)  
 *.mli      (magnitude image of SLC after doing multilook)  
 *.mli.par  (same thing like *.slc.par, but width and length are changed due to multi-looking)  
 *.rslc     (co-registrated SLC, for TS-InSAR, usually coregistrated to one master image)  
