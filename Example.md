@@ -9,7 +9,7 @@ pysarApp.py ${PROJECT_NAME}.txt
 wget https://zenodo.org/record/2596744/files/FernandinaSenDT128.tar.xz
 tar -xvJf FernandinaSenDT128.tar.xz
 cd FernandinaSenDT128/PYSAR
-pysarApp.py ${PYSAR_HOME}/examples/input_files/FernandinaSenDT128.txt     
+pysarApp.py ${PYSAR_HOME}/docs/examples/input_files/FernandinaSenDT128.txt     
 ```
 
 <p align="left">
@@ -22,7 +22,7 @@ pysarApp.py ${PYSAR_HOME}/examples/input_files/FernandinaSenDT128.txt
 wget https://zenodo.org/record/2613771/files/WellsEnvD2T399.tar.xz
 tar -xvJf WellsEnvD2T399.tar.xz
 cd WellsEnvD2T399/PYSAR
-pysarApp.py ${PYSAR_HOME}/examples/input_files/WellsEnvD2T399.txt
+pysarApp.py ${PYSAR_HOME}/docs/examples/input_files/WellsEnvD2T399.txt
 ```
 
 <p align="left">
@@ -35,7 +35,7 @@ pysarApp.py ${PYSAR_HOME}/examples/input_files/WellsEnvD2T399.txt
 wget https://zenodo.org/record/2557863/files/KujuAlosAT422F650.tar.xz
 tar -xvJf KujuAlosAT422F650.tar.xz
 cd KujuAlosAT422F650/PYSAR
-pysarApp.py ${PYSAR_HOME}/examples/input_files/KujuAlosAT422F650.txt     
+pysarApp.py ${PYSAR_HOME}/docs/examples/input_files/KujuAlosAT422F650.txt     
 ```
 
 <p align="left">
