@@ -8,4 +8,4 @@
 + Pepe, A., and R. Lanari (2006), On the extension of the minimum cost flow algorithm for phase unwrapping of multitemporal differential SAR interferograms, Geoscience and Remote Sensing, IEEE Transactions on, 44(9), 2374-2383, doi:10.1109/TGRS.2006.873207.
 + Perissin, D., and T. Wang (2012), Repeat-pass SAR interferometry with partially coherent targets, Geoscience and Remote Sensing, IEEE Transactions on, 50(1), 271-280, doi:10.1109/tgrs.2011.2160644.
 + Tough, R. J. A., D. Blacknell, and S. Quegan (1995), A Statistical Description of Polarimetric and Interferometric Synthetic Aperture Radar Data, Proceedings: Mathematical and Physical Sciences, 449(1937), 567-589, doi:10.1098/rspa.1995.0059.
-+ Yunjun, Z., H. Fattahi, F. Amelung (2019), InSAR time series analysis: error correction and noise reduction (under review).
++ Yunjun, Z., H. Fattahi, F. Amelung (2019), Small baseline InSAR time series analysis: unwrapping error correction and noise reduction (under review).
