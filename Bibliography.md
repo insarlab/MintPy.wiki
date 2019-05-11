@@ -1,13 +1,11 @@
-Berardino, P., G. Fornaro, R. Lanari, and E. Sansosti (2002), A new algorithm for surface deformation monitoring based on small baseline differential SAR interferograms, _Geoscience and Remote Sensing, IEEE Transactions on_, 40(11), 2375-2383, doi:[10.1109/TGRS.2002.803792](http://dx.doi.org/10.1109/TGRS.2002.803792).   
-
-Doin, M. P., C. Lasserre, G. Peltzer, O. Cavalié, and C. Doubre (2009), Corrections of stratified tropospheric delays in SAR interferometry: Validation with global atmospheric models, _Journal of Applied Geophysics_, 69(1), 35-50, doi:[10.1016/j.jappgeo.2009.03.010](http://dx.doi.org/10.1016/j.jappgeo.2009.03.010).   
-
-Fattahi, H., and F. Amelung (2013), DEM Error Correction in InSAR Time Series, _Geoscience and Remote Sensing, IEEE Transactions on,_ 51(7), 4249-4259, doi:[10.1109/TGRS.2012.2227761](http://dx.doi.org/10.1109/TGRS.2012.2227761).   
-
-Fattahi, H., and F. Amelung (2014), InSAR uncertainty due to orbital errors, _Geophysical Journal International_, 199(1), 549-560, doi:[10.1093/gji/ggu276](http://dx.doi.org/10.1093/gji/ggu276).   
-
-Fattahi, H., and F. Amelung (2015), InSAR bias and uncertainty due to the systematic and stochastic tropospheric delay, _Journal of Geophysical Research: Solid Earth_ (120), doi:[10.1002/2015JB012419](http://dx.doi.org/10.1002/2015JB012419).   
-
-Jolivet, R., R. Grandin, C. Lasserre, M. P. Doin, and G. Peltzer (2011), Systematic InSAR tropospheric phase delay corrections from global meteorological reanalysis data, _Geophysical Research Letters_, 38(17), L17311, doi:[10.1029/2011GL048757](http://dx.doi.org/10.1029/2011GL048757).
-
-Tizzani, P., P. Berardino, F. Casu, P. Euillades, M. Manzo, G. P. Ricciardi, G. Zeni, and R. Lanari (2007), Surface deformation of Long Valley caldera and Mono Basin, California, investigated with the SBAS-InSAR approach, _Remote Sensing of Environment_, 108(3), 277-289, doi:[10.1016/j.rse.2006.11.015](http://dx.doi.org/10.1016/j.rse.2006.11.015).   
++ Berardino, P., G. Fornaro, R. Lanari, and E. Sansosti (2002), A new algorithm for surface deformation monitoring based on small baseline differential SAR interferograms, Geoscience and Remote Sensing, IEEE Transactions on, 40(11), 2375-2383, doi:10.1109/TGRS.2002.803792.
++ Doin, M. P., C. Lasserre, G. Peltzer, O. Cavalié, and C. Doubre (2009), Corrections of stratified tropospheric delays in SAR interferometry: Validation with global atmospheric models, Journal of Applied Geophysics, 69(1), 35-50, doi:10.1016/j.jappgeo.2009.03.010.
++ Fattahi, H., and F. Amelung (2013), DEM Error Correction in InSAR Time Series, Geoscience and Remote Sensing, IEEE Transactions on, 51(7), 4249-4259, doi:10.1109/TGRS.2012.2227761.
++ Fattahi, H., and F. Amelung (2014), InSAR uncertainty due to orbital errors, Geophysical Journal International, 199(1), 549-560, doi:10.1093/gji/ggu276.
++ Jolivet, R., R. Grandin, C. Lasserre, M. P. Doin, and G. Peltzer (2011), Systematic InSAR tropospheric phase delay corrections from global meteorological reanalysis data, Geophysical Research Letters, 38(17), L17311, doi:10.1029/2011GL048757.
++ Jolivet, R., P. S. Agram, N. Y. Lin, M. Simons, M. P. Doin, G. Peltzer, and Z. Li (2014), Improving InSAR geodesy using global atmospheric models, Journal of Geophysical Research: Solid Earth, 119(3), 2324-2341, doi:10.1002/2013JB010588.
++ Marinkovic, P., and Y. Larsen (2013), Consequences of long-term ASAR local oscillator frequency decay - An empirical study of 10 years of data, paper presented at Proceedings of the Living Planet Symposium (abstract), European Space Agency, Edinburgh, U. K.
++ Pepe, A., and R. Lanari (2006), On the extension of the minimum cost flow algorithm for phase unwrapping of multitemporal differential SAR interferograms, Geoscience and Remote Sensing, IEEE Transactions on, 44(9), 2374-2383, doi:10.1109/TGRS.2006.873207.
++ Perissin, D., and T. Wang (2012), Repeat-pass SAR interferometry with partially coherent targets, Geoscience and Remote Sensing, IEEE Transactions on, 50(1), 271-280, doi:10.1109/tgrs.2011.2160644.
++ Tough, R. J. A., D. Blacknell, and S. Quegan (1995), A Statistical Description of Polarimetric and Interferometric Synthetic Aperture Radar Data, Proceedings: Mathematical and Physical Sciences, 449(1937), 567-589, doi:10.1098/rspa.1995.0059.
++ Yunjun, Z., H. Fattahi, F. Amelung (2019), InSAR time series analysis: error correction and noise reduction (under review).
