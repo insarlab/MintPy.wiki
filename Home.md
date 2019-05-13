@@ -1,5 +1,5 @@
    
-+ Google Group: [https://groups.google.com/forum/#!forum/py-sar](https://groups.google.com/forum/#!forum/py-sar)   
++ Google Group: [https://groups.google.com/forum/#!forum/mintpy](https://groups.google.com/forum/#!forum/mintpy)   
    
 + [Tutorials on Jupyter Notebooks](https://github.com/insarlab/MintPy/tree/master/docs/tutorials)      
 
