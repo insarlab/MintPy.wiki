@@ -1,4 +1,4 @@
-There are two coordination systems in PySAR: **radar coordinate** and **geo coordinate**. Geo coordinate is defined in WGS84 coordination for horizontal direction, and determined by the following [ROI_PAC attributes](https://github.com/yunjunz/PySAR/wiki/Attributes) in latitude and longitude. The following shows examples from *KujuAlosAT422F650/PYSAR/GEOCODE/geo_velocity.h5*:
+There are two coordination systems in MintPy: **radar coordinate** and **geo coordinate**. Geo coordinate is defined in WGS84 coordination for horizontal direction, and determined by the following [ROI_PAC attributes](https://github.com/insarlab/MintPy/wiki/Attributes) in latitude and longitude. The following shows examples from *KujuAlosAT422F650/mintpy/geo/geo_velocity.h5*:
 
     X_FIRST    131.02409876
     Y_FIRST    33.63756779
@@ -9,4 +9,4 @@ There are two coordination systems in PySAR: **radar coordinate** and **geo coor
 
 X/Y_FIRST are the longitude/latitude value of the first (upper left corner) pixel’s upper left corner, as shown below:   
    
-<img src="https://github.com/yunjunz/PySAR/blob/master/docs/resources/coord_index.png" width="400">
+<img src="https://github.com/insarlab/MintPy/blob/master/docs/resources/coord_index.png" width="400">
