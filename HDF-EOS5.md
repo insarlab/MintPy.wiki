@@ -1,8 +1,8 @@
-We recommend using [HDF-EOS5 format](http://hdfeos.org) to share the displacement time-series product, which can be generated using _save_hdfeos5.py_ in PySAR. 
+We recommend using [HDF-EOS5 format](http://hdfeos.org) to share the displacement time-series product, which can be generated using `save_hdfeos5.py` in MintPy. 
 
+### Filename convention ###
 
-### Filename convention    
-We use a filename convension inheritated from [UNAVCO InSAR Archive format](https://winsar.unavco.org/insar/).
+We use a filename convention inherited from [UNAVCO InSAR Archive format](https://winsar.unavco.org/insar/).
 
 \<SAT>\_\<SW>\_\<RELORB>\_\<FRAME1>(\_\<FRAME2>)\_\<DATE1>\_\<DATE2>(\_\<SUB>).he5
 
