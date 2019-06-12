@@ -4,7 +4,7 @@ Metadata reference: https://mintpy.readthedocs.io/en/latest/api/attributes/#requ
 
 ### From *.hdr file
 
-.hdf file can be read using `readfile.read_envi_hdr()`
+.hdr file can be read using `readfile.read_envi_hdr()`
 
 + samples -> WIDTH     
 + lines -> LENGTH, FILE_LENGTH     
