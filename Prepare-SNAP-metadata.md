@@ -22,7 +22,6 @@ Metadata reference: https://mintpy.readthedocs.io/en/latest/api/attributes/#requ
 + range_looks -> RLOOKS
 + pulse_repetition_frequency -> PRF [optional]
 + slant_range_to_first_pixel -> STARTING_RANGE
-+ Perp Baseline -> P_BASELINE_TOP_HDR / P_BASELINE_BOTTOM_HDR
 
 + RANGE_PIXEL_SIZE
 + EARTH_RADIUS
@@ -30,3 +29,7 @@ Metadata reference: https://mintpy.readthedocs.io/en/latest/api/attributes/#requ
 + PLATFORM
 + AZIMUTH_PIXEL_SIZE [optional]
 + HEADING [optional]
+
+#### Interferogram dependent
++ Perp Baseline -> P_BASELINE_TOP_HDR / P_BASELINE_BOTTOM_HDR
++ DATE12
