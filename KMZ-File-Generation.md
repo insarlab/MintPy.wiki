@@ -1,11 +1,11 @@
-MintPy includes the ability to generate KMZ (Keyhole Markup Zip) files from raw data for easy offline viewing via the `save_kmz_timeseries.py` script. The script takes the data file for which a KMZ file is to be generated as well as a few view parameters and outputs a KMZ file, which contains a series of resources and sub-KML files of the data at various levels of detail (LODs), which can be loaded into a GIS program, such as Google Earth for geospatial analysis.
+MintPy includes the ability to generate KMZ (Keyhole Markup Zip) files from raw data for easy offline viewing via the `save_kmz_timeseries.py` script. The script takes the data file for which a KMZ file is to be generated as well as a few view parameters and outputs a KMZ file, which contains a series of resources and sub-KML files of the data at various levels of details (LODs), which can be loaded into a GIS program, such as Google Earth for geospatial analysis.
 
 ## What are KML and KMZ files?
 KML files, also known as Keyhole Markup Language files, are a specialized, XML based, file standard, developed by Google, to allow for the display of geographic data in Earth Viewer programs, such as its own Google Earth. KML files can hold placemark elements, ground overlays, paths, polygons, and many more specialized elements.
 
-Meanwhile, KMZ files are a compressed ZIP file containing at least one, and often more, KML file(s) as well as various auxiliary resources. They are of particular use when KML files depend on local files, such as specific placemark icons or javascript files, that need to be referenced standardly within the KML files. They are also useful when wanting to load a variety of KML files into an earth viewer program at once.   
+KMZ files are a compressed ZIP file containing at least one, and often more, KML file(s) as well as various auxiliary resources. They are of particular use when KML files depend on local files, such as specific placemark icons or javascript files, that need to be referenced standardly within the KML files. They are also useful when wanting to load a variety of KML files into an earth viewer program at once.
 
-[Keyhole Markup Language Docs](https://developers.google.com/kml/)
+[Link to Docs on Google](https://developers.google.com/kml/)
 
 ## `save_kmz_timeseries.py`
 The `save_kmz_timeseries.py` script within MintPy takes raw geodetic data files and outputs a KMZ file of that data at multiple levels of detail for loading within a local earth viewer program. It handles reading in the data file, subsetting of the data into regionalized boxes, writing the required KML files, referencing the appropriate auxiliary resources, and zipping all of the files together into a KMZ file. 
