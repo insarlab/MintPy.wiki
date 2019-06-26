@@ -3,8 +3,6 @@
    
 + [Tutorials on Jupyter Notebooks](https://github.com/insarlab/MintPy/tree/master/docs/tutorials)      
 
-+ [Example datasets](https://github.com/insarlab/MintPy/wiki/Example)     
-
 + [Example template files for InSAR processors](https://github.com/insarlab/MintPy/tree/master/docs/examples/input_files)      
 
 + [parallel computing using Dask](https://github.com/2gotgrossman/dask-rsmas-presentation) - presentation by David Grossman
