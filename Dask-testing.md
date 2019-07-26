@@ -23,7 +23,7 @@ export SCRATCHDIR=$PWD
 
 wget https://zenodo.org/record/3348372/files/unittestGalapagosSenDT128.tar.xz
 tar -xvJf unittestGalapagosSenDT128.tar.xz
-$MINTPY_HOME/mintpy/smallbaselineApp.py  $MINTPY_HOME/docs/examples/input_files/unittestGalapagosSenDT128.template
+$MINTPY_HOME/mintpy/smallbaselineApp.py  $MINTPY_HOME/test/unittestGalapagosSenDT128.template
 ```
 
 If it works, the screen displays after a short while:
