@@ -1,9 +1,28 @@
 This test checks the interferogram inversion using the Dask tools with multiple processors. To conduct a test, go to your test directory, download and untar the test data and run `smallbaselineApp.py`:
 
-```bash
+```
+bash
+export MINTPY_HOME=$PWD/MintPy
+export PYTHON3DIR=$PWD/miniconda3
+export PATH=${PATH}:${PYTHON3DIR}/bin
+git clone https://github.com/insarlab/MintPy.git $MINTPY_HOME
+
+miniconda_version=Miniconda3-4.5.12-Linux-x86_64.sh
+wget http://repo.continuum.io/miniconda/$miniconda_version --no-check-certificate #; if ($? != 0) exit; 
+chmod 755 $miniconda_version
+./$miniconda_version -b -p $PYTHON3DIR
+
+$PYTHON3DIR/bin/conda config --add channels conda-forge
+$PYTHON3DIR/bin/conda install --yes --file $MINTPY_HOME/docs/conda.txt
+
+$PYTHON3DIR/bin/pip install git+https://github.com/matplotlib/basemap.git#egg=mpl_toolkits
+$PYTHON3DIR/bin/pip install git+https://github.com/tylere/pykml.git
+
+export PYTHONPATH=${MINTPY_HOME}
+
 wget https://zenodo.org/record/3348372/files/unittestGalapagosSenDT128.tar.xz
 tar -xvJf unittestGalapagosSenDT128.tar.xz
-smallbaselineApp.py --dir mintpy $MINTPY_HOME/test/unittestGalapagosSenDT128.template
+$MINTPY_HOME/mintpy/smallbaselineApp.py --dir mintpy $MINTPY_HOME/test/unittestGalapagosSenDT128.template
 ```
 
 If it works, the screen displays after a short while:
