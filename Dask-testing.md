@@ -1,11 +1,13 @@
-This test checks the interferogram inversion using the Dask tools with multiple processors. To conduct a test, go to your test directory, download and untar the test data and run `smallbaselineApp,py`:
-```
+This test checks the interferogram inversion using the Dask tools with multiple processors. To conduct a test, go to your test directory, download and untar the test data and run `smallbaselineApp.py`:
+
+```bash
 wget https://zenodo.org/record/3348372/files/unittestGalapagosSenDT128.tar.xz
 tar -xvJf unittestGalapagosSenDT128.tar.xz
-smallbaselineApp.py --dir mintpy $MINTPY_HOME/docs/examples/input_files/unittestGalapagosSenDT128.template
+smallbaselineApp.py --dir mintpy $MINTPY_HOME/test/unittestGalapagosSenDT128.template
 ```
 
 If it works, the screen displays after a short while:
+
 ```
 number of columns : 1364
 reference pixel in y/x: (455, 842) from dataset: unwrapPhase
