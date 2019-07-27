@@ -20,6 +20,7 @@ $PYTHON3DIR/bin/pip install git+https://github.com/tylere/pykml.git
 export PATH=${PYTHON3DIR}/bin:${PATH}
 export PYTHONPATH=${MINTPY_HOME}
 export SCRATCHDIR=$PWD
+export PROJ_LIB=$PYTHON3DIR/share/proj
 
 wget https://zenodo.org/record/3348372/files/unittestGalapagosSenDT128.tar.xz
 tar -xvJf unittestGalapagosSenDT128.tar.xz
