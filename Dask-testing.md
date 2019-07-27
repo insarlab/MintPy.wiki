@@ -17,7 +17,7 @@ $PYTHON3DIR/bin/conda install --yes --file $MINTPY_HOME/docs/conda.txt
 $PYTHON3DIR/bin/pip install git+https://github.com/matplotlib/basemap.git#egg=mpl_toolkits
 $PYTHON3DIR/bin/pip install git+https://github.com/tylere/pykml.git
 
-export PATH=${PATH}:${PYTHON3DIR}/bin
+export PATH=${PYTHON3DIR}/bin:${PATH}
 export PYTHONPATH=${MINTPY_HOME}
 export SCRATCHDIR=$PWD
 
