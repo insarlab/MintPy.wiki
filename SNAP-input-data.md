@@ -46,11 +46,11 @@ This workflow makes it possible to work with an area of interest covered by any 
 /interferograms
     /20190427_20190602
         /20190427_20190602_coh_tc.data
-            /coh.img                                    #mintpy.load.corFile
+            /coh.img                                  #mintpy.load.corFile
             /coh.hdr
         20190427_20190602_coh_tc.dim
         /20190427_20190602_filt_int_sub_tc .data
-            /filt_int.img                                #mintpy.load.intFile
+            /filt_int.img                             #mintpy.load.intFile
             /filt_int.hdr
         20190427_20190602_filt_int_sub_tc.dim
         /20190427_20190602_unw_tc .data
@@ -59,7 +59,7 @@ This workflow makes it possible to work with an area of interest covered by any 
         20190427_20190602_unw_tc.dim
     ...
 /dem_tc.data 
-    /dem.img                                         #mintpy.load.demFile
+    /dem.img                                          #mintpy.load.demFile
     /dem.hdr
 dem_tc.dim
 /mintpy
@@ -71,9 +71,8 @@ Note that the filepaths point toward the all the .img files that are found withi
 
 ```
 mintpy.load.processor = snap
-mintpy.load.unwFile = /home/interferograms/*_*/*_tc*.data/Unw*.img
-mintpy.load.corFile  = /home/interferograms/*_*/*_tc*.data/Phase*.img
-mintpy.load.intFile = /home/interferograms//*_*/*_tc*.data/coh*.img
+mintpy.load.unwFile = /home/interferograms/*_*/*_tc*.data/Unw_*.img
+mintpy.load.corFile = /home/interferograms/*_*/*_tc*.data/coh_*.img
 mintpy.load.demFile = /home/dem_tc.data/dem*.img
 ```
 
