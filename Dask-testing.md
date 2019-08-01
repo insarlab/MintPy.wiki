@@ -35,12 +35,17 @@ cd $MINTPY_HOME
 git checkout master
 ```
 
-Install latest MintPy version
+Install latest MintPy version (together with Miniconda)
 ```
+bash
+miniconda_version=Miniconda3-4.5.12-Linux-x86_64.sh
+wget http://repo.continuum.io/miniconda/$miniconda_version --no-check-certificate #; if ($? != 0) exit; 
+chmod 755 $miniconda_version
+
+export PYTHON3DIR=$PWD/miniconda3
 export MINTPY_HOME=$PWD/MintPy
 git clone https://github.com/insarlab/MintPy.git $MINTPY_HOME
 
-export PYTHON3DIR=$PWD/miniconda3
 rm -rf $PYTHON3DIR
 ./$miniconda_version -b -p $PYTHON3DIR
 $PYTHON3DIR/bin/conda config --add channels conda-forge
@@ -48,7 +53,7 @@ $PYTHON3DIR/bin/conda install --yes --file $MINTPY_HOME/docs/conda.txt
 $PYTHON3DIR/bin/pip install git+https://github.com/tylere/pykml.git
 $PYTHON3DIR/bin/pip install git+https://github.com/matplotlib/basemap.git#egg=mpl_toolkits
 ```
-Set paths and get and run testate:
+Set paths, download and run test data:
 ```
 export PATH=${PYTHON3DIR}/bin:${PATH}
 export PYTHONPATH=${MINTPY_HOME}
