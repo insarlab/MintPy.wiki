@@ -1,21 +1,17 @@
 This test checks the interferogram inversion using the Dask tools. To conduct a test, go to your test directory, download and untar the test data and run `smallbaselineApp.py`.
 
-With the commands below you are installing the June 1 Python version
+Install: the June 1 Python version:
 
 ```
-bash
-mkdir -p test_mintpy
+mkdir test_mintpy
+cd test_mintpy
 
-#get test data
-wget https://zenodo.org/record/3348372/files/unittestGalapagosSenDT128.tar.xz
-tar -xvJf unittestGalapagosSenDT128.tar.xz
+bash
 
 miniconda_version=Miniconda3-4.5.12-Linux-x86_64.sh
 wget http://repo.continuum.io/miniconda/$miniconda_version --no-check-certificate #; if ($? != 0) exit; 
 chmod 755 $miniconda_version
 
-export MINTPY_HOME=$PWD/MintPy
-git clone https://github.com/insarlab/MintPy.git $MINTPY_HOME
 
 # Install June 1 MintPy
 export OLDPYTHON3DIR=$PWD/old_miniconda3
@@ -23,6 +19,8 @@ rm -rf $OLDPYTHON3DIR
 ./$miniconda_version -b -p $OLDPYTHON3DIR
 $OLDPYTHON3DIR/bin/conda config --add channels conda-forge
 
+export MINTPY_HOME=$PWD/MintPy
+git clone https://github.com/insarlab/MintPy.git $MINTPY_HOME
 cd $MINTPY_HOME
 git checkout 944a39ab002690c9f9c2c83b2d9425e3601a1cb1
 $OLDPYTHON3DIR/bin/conda install --yes --file $MINTPY_HOME/docs/conda.txt
@@ -31,11 +29,12 @@ $OLDPYTHON3DIR/bin/pip install git+https://github.com/tylere/pykml.git
 export PATH=${OLDPYTHON3DIR}/bin:${PATH}
 export PROJ_LIB=$OLDPYTHON3DIR/share/proj
 
+# checkout of current master as only this one has unittestGalapagosSenDT128.template
 cd $MINTPY_HOME
 git checkout master
 ```
 
-Install latest MintPy version (together with Miniconda)
+Install latest python version:
 ```
 bash
 miniconda_version=Miniconda3-4.5.12-Linux-x86_64.sh
@@ -52,22 +51,34 @@ $PYTHON3DIR/bin/conda config --add channels conda-forge
 $PYTHON3DIR/bin/conda install --yes --file $MINTPY_HOME/docs/conda.txt
 $PYTHON3DIR/bin/pip install git+https://github.com/tylere/pykml.git
 $PYTHON3DIR/bin/pip install git+https://github.com/matplotlib/basemap.git#egg=mpl_toolkits
+
 ```
-Set paths, download and run test data:
+Download  test data:
 ```
+wget https://zenodo.org/record/3348372/files/unittestGalapagosSenDT128.tar.xz
+tar -xvJf unittestGalapagosSenDT128.tar.xz
+```
+Set paths, run test data with current version:
+```
+export MINTPY_HOME=$PWD/MintPy
 export PATH=${PYTHON3DIR}/bin:${PATH}
 export PYTHONPATH=${MINTPY_HOME}
 export SCRATCHDIR=$PWD
-$MINTPY_HOME/mintpy/smallbaselineApp.py  $MINTPY_HOME/test/unittestGalapagosSenDT128.template
 
-
-wget https://zenodo.org/record/3348372/files/unittestGalapagosSenDT128.tar.xz
-tar -xvJf unittestGalapagosSenDT128.tar.xz
-
-export SCRATCHDIR=$PWD
-$MINTPY_HOME/mintpy/smallbaselineApp.py  $MINTPY_HOME/test/unittestGalapagosSenDT128.template
 $MINTPY_HOME/mintpy/smallbaselineApp.py  $MINTPY_HOME/test/unittestGalapagosSenDT128.template
 ```
+
+
+Set paths, run test data with old version:
+```
+export MINTPY_HOME=$PWD/MintPy
+export PATH=${OLDPYTHON3DIR}/bin:${PATH}
+export PYTHONPATH=${MINTPY_HOME}
+export SCRATCHDIR=$PWD
+
+$MINTPY_HOME/mintpy/smallbaselineApp.py  $MINTPY_HOME/test/unittestGalapagosSenDT128.template
+```
+
 
 If it works, the screen displays after a short while:
 
