@@ -28,17 +28,18 @@ git checkout 944a39ab002690c9f9c2c83b2d9425e3601a1cb1
 $OLDPYTHON3DIR/bin/conda install --yes --file $MINTPY_HOME/docs/conda.txt
 $OLDPYTHON3DIR/bin/pip install git+https://github.com/tylere/pykml.git
 
-export PYTHONPATH=${MINTPY_HOME}
 export PATH=${OLDPYTHON3DIR}/bin:${PATH}
 export PROJ_LIB=$OLDPYTHON3DIR/share/proj
 
-export SCRATCHDIR=$PWD
 cd $MINTPY_HOME
 git checkout master
-$MINTPY_HOME/mintpy/smallbaselineApp.py  $MINTPY_HOME/test/unittestGalapagosSenDT128.template
+```
 
+Install latest MintPy version
+```
+export MINTPY_HOME=$PWD/MintPy
+git clone https://github.com/insarlab/MintPy.git $MINTPY_HOME
 
-# Install latest MintPy version
 export PYTHON3DIR=$PWD/miniconda3
 rm -rf $PYTHON3DIR
 ./$miniconda_version -b -p $PYTHON3DIR
@@ -46,12 +47,20 @@ $PYTHON3DIR/bin/conda config --add channels conda-forge
 $PYTHON3DIR/bin/conda install --yes --file $MINTPY_HOME/docs/conda.txt
 $PYTHON3DIR/bin/pip install git+https://github.com/tylere/pykml.git
 $PYTHON3DIR/bin/pip install git+https://github.com/matplotlib/basemap.git#egg=mpl_toolkits
-
+```
+Set paths and get and run testate:
+```
 export PATH=${PYTHON3DIR}/bin:${PATH}
 export PYTHONPATH=${MINTPY_HOME}
+export SCRATCHDIR=$PWD
+$MINTPY_HOME/mintpy/smallbaselineApp.py  $MINTPY_HOME/test/unittestGalapagosSenDT128.template
+
 
 wget https://zenodo.org/record/3348372/files/unittestGalapagosSenDT128.tar.xz
 tar -xvJf unittestGalapagosSenDT128.tar.xz
+
+export SCRATCHDIR=$PWD
+$MINTPY_HOME/mintpy/smallbaselineApp.py  $MINTPY_HOME/test/unittestGalapagosSenDT128.template
 $MINTPY_HOME/mintpy/smallbaselineApp.py  $MINTPY_HOME/test/unittestGalapagosSenDT128.template
 ```
 
