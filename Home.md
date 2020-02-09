@@ -1,7 +1,7 @@
    
 + Google Group: [https://groups.google.com/forum/#!forum/mintpy](https://groups.google.com/forum/#!forum/mintpy)   
    
-+ [Tutorials on Jupyter Notebooks](https://github.com/insarlab/MintPy/tree/master/docs/tutorials)      
++ [Tutorials on Jupyter Notebooks](https://github.com/insarlab/MintPy-tutorial)      
 
 + [Example template files for InSAR processors](https://github.com/insarlab/MintPy/tree/master/docs/examples/input_files)      
 
