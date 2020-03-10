@@ -15,7 +15,7 @@ This aims to make the world of open source Multi-temporal InSAR just a little bi
 +  All input files should contain all required metadata since each .dim file is parsed individually - this is why the DEM file is exported after co-registration
 + .dim files should only have one band
 + prep_snap.py was built and tested on data generated through the following workflow - more testing is required.
-+ Feel free to add/modify more details/notes. A better-documented note helps everyone.
++ Feel free to add/modify more details/notes. A better-documented note helps everyone!
 
 ## Workflow
 
