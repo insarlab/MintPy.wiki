@@ -7,12 +7,15 @@ This follows a different approach than the SNAP native PSI export with [StaMPS](
 This aims to make the world of open source Multi-temporal InSAR just a little bit more user friendly.
 
 # Workflow for creating input files
+
 ## Notes
+
 +  All [required](https://mintpy.readthedocs.io/en/latest/api/attributes/#required_attributes) sensor / baseline data are written to the .dim during SNAP processing
 +  Baseline attributes specifically is written during co-registration (SNAP back-geocoding) step.
 +  All input files should contain all required metadata since each .dim file is parsed individually - this is why the DEM file is exported after co-registration
 + .dim files should only have one band
-+  prep_snap.py was built and tested on data generated through the following workflow - more testing is required.
++ prep_snap.py was built and tested on data generated through the following workflow - more testing is required.
++ Feel free to add/modify more details/notes. A better-documented note helps everyone.
 
 ## Workflow
 
