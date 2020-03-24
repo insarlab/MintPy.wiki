@@ -10,3 +10,5 @@
   - run $MINTPY_HOME/test/test_smallbaselineApp.py
   - update docker image
   - (maybe even) update conda build
+
++ add `save_geotiff.py` to export products to .tiff format, then one can use gdal to export them to a various GIS format.
