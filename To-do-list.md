@@ -1,0 +1,7 @@
++ Conda installation
+
++ support multilooking during load_data.
+  - for unwrapPhase, complex multilooking should be applied; and spatial coherence should be re-estimated based on the multilooked unwrapped interferogram because averaging spatial coherence does not make sense.
+  - for geometry, nearest neighbor sampling should be used instead of averaging.
+
++ Add interactive jupyter notebook using Google Colab, so that one can run those example using a web browser only. 
