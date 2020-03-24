@@ -5,3 +5,8 @@
   - for geometry, nearest neighbor sampling should be used instead of averaging.
 
 + Add interactive jupyter notebook using Google Colab, so that one can run those example using a web browser only. 
+
++ Setup circle CI to do:
+  - run $MINTPY_HOME/test/test_smallbaselineApp.py
+  - update docker image
+  - (maybe even) update conda build
