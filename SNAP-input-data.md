@@ -6,10 +6,11 @@ An effort has been made in MintPy to integrate the outputs of SNAP directly for 
 
 ### * Notes * ###
 
-+  Only limited testing has been done on `prep_snap.py`. It is possible that different SNAP workflows would not create a .dim file that is not expected by the script. This is because prep_snap.py tries to extract attribute files from the .dim XML file using simple parsing which might be sensitive to different workflows. The script was developed on data prepared by the workflow detailed earlier using Python / SNAP / snappy.
-+  Only geocoded (SNAP terrain correction step) data are supported so far. However, support for datasets in radar geometry should be easy to add.
-+  Only tested on Sentinel-1.
-+  No formal comparison / assessment has been done yet.
++ Only limited testing has been done on `prep_snap.py`. It is possible that different SNAP workflows would not create a .dim file that is not expected by the script. This is because prep_snap.py tries to extract attribute files from the .dim XML file using simple parsing which might be sensitive to different workflows. The script was developed on data prepared by the workflow detailed earlier using Python / SNAP / snappy.
++ Only geocoded (SNAP terrain correction step) data are supported so far. However, support for datasets in radar geometry should be easy to add.
++ Only tested on Sentinel-1.
++ No formal comparison / assessment has been done yet.
++ Contributions are more than welcomed.
 
 ### SNAP Workflow ###
 
