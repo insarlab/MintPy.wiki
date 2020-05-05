@@ -4,12 +4,12 @@
 
 An effort has been made in MintPy to integrate the outputs of SNAP directly for ease of processing. Different from the SNAP extensional export for PSI with [StaMPS](https://github.com/dbekaert/StaMPS), MintPy reads the native SNAP .dim files directly. This makes it possible to generate input files in SNAP and ingest it directly into MintPy. This recipe below should work as long as the correct workflow has been followed. The aim to make the world of open-source Multi-temporal InSAR just a little bit more user friendly.
 
-### * Notes * ###
+### Notes ###
 
 + Only limited testing has been done on `prep_snap.py`. It is possible that different SNAP workflows would not create a .dim file that is not expected by the script. This is because prep_snap.py tries to extract attribute files from the .dim XML file using simple parsing which might be sensitive to different workflows. The script was developed on data prepared by the workflow detailed earlier using Python / SNAP / snappy.
 + Only geocoded (SNAP terrain correction step) data are supported so far. However, support for datasets in radar geometry should be easy to add.
 + Only tested on Sentinel-1.
-+ No formal comparison / assessment has been done yet.
++ No formal comparison / assessment has been done yet. Use it at your own risk.
 + Contributions are more than welcomed.
 
 ### SNAP Workflow ###
