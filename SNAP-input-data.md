@@ -42,11 +42,11 @@ This workflow makes it possible to work with an area of interest covered by any 
 15. Terrain correct all four Mintpy products
 16. Subset all four MintPy products by region - must be done after terrain correction to ensure identical extents.
 
-The resulting directory should have a structure similar to the example [here](https://mintpy.readthedocs.io/en/latest/dir_structure/#snap). Then prepare a template file following the example in the same link previously and run `smallbaselineApp.py`.
+The resulting directory should have a structure similar to the example [here](https://mintpy.readthedocs.io/en/latest/dir_structure/#snap), which also include an example template file. The rest (running `smallbaselineApp.py`) is the same as shown in the [example dataset](https://mintpy.readthedocs.io/en/latest/demo_dataset/).
 
 ### Contributing ###
 
-+  Only limited testing has been done on `prep_snap.py`. It is possible that different SNAP workflows would not create a .dim file properly readable by prep_snap.py. This is because prep_snap.py tries to extract attribute files from the .dim xml file using simple parsing which might be sensitive to different workflows. Script was developed on data prepared by the workflow detailed earlier using Python / SNAP / snappy.
++  Only limited testing has been done on `prep_snap.py`. It is possible that different SNAP workflows would not create a .dim file that is not expected by the script. This is because prep_snap.py tries to extract attribute files from the .dim XML file using simple parsing which might be sensitive to different workflows. The script was developed on data prepared by the workflow detailed earlier using Python / SNAP / snappy.
 +  So far it only accepts geocoded (SNAP terrain correction step) data - not in radar geometry. Although, this should be possible.
 +  Only tested on Sentinel-1
-+  No comparison / assessment has been done yet
++  No formal comparison / assessment has been done yet.
