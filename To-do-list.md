@@ -12,3 +12,5 @@
   - (maybe even) update conda build
 
 + add `save_geotiff.py` to export products to .tiff format, then one can use gdal to export them to a various GIS format.
+
++ add `utils/writefile/write_binary()` similar to read_binary() to be generic, and retire those individual functions.
