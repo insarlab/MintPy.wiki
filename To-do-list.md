@@ -6,6 +6,8 @@
 
 + Setup circle CI to do:
   - run $MINTPY_HOME/test/test_smallbaselineApp.py
+  - add unit test for the most vulnerable functions
+  - test PyAPS
   - update docker image
   - (maybe even) update conda build
 
