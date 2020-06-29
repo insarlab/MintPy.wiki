@@ -1,6 +1,6 @@
 ## Technical features
 
-+ add `mintpy.load.autoPath`
++ add `mintpy.load.autoPath` for isce, aria
 
 + support .unw file input in tropo_pyaps3.py
 
