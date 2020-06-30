@@ -1,9 +1,5 @@
 ## Technical features
 
-+ add `mintpy.load.autoPath` for isce, aria
-
-+ support .unw file input in tropo_pyaps3.py
-
 + Conda installation
 
 + Add interactive jupyter notebook using Google Colab, so that one can run those example using a web browser only. 
