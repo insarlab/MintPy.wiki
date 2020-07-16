@@ -1,6 +1,6 @@
 ## Technical features
 
-+ Conda installation
++ `conda install mintpy`
 
 + Add interactive jupyter notebook using Google Colab, so that one can run those example using a web browser only. 
 
