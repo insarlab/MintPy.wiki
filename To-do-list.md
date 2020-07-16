@@ -5,13 +5,10 @@
 + Add interactive jupyter notebook using Google Colab, so that one can run those example using a web browser only. 
 
 + Setup circle CI to do:
-  - run $MINTPY_HOME/test/test_smallbaselineApp.py
   - add unit test for the most vulnerable functions
   - test PyAPS
   - update docker image
   - (maybe even) update conda build
-
-+ add `save_geotiff.py` to export products to .tiff format, then one can use gdal to export them to a various GIS format.
 
 + add `utils/writefile/write_binary()` similar to read_binary() to be generic, and retire those individual functions.
 
