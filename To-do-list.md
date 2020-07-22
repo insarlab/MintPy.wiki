@@ -1,12 +1,13 @@
 ## Technical features
 
++ detailed instruction on the input data requirements, how it's implemented for the current supported products and suggestions to currently un-supported products.
+
 + `conda install mintpy`
 
 + Add interactive jupyter notebook using Google Colab, so that one can run those example using a web browser only. 
 
 + Setup circle CI to do:
   - add unit test for the most vulnerable functions
-  - test PyAPS
   - update docker image
   - (maybe even) update conda build
 
