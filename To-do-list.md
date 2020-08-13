@@ -4,6 +4,8 @@
 
 + `conda install mintpy`
 
++ Add documents on using [Panoply](https://www.giss.nasa.gov/tools/panoply/) to visualize HDF5 files, similar to [ARIA example](https://aria.jpl.nasa.gov/node/100).
+
 + Add interactive jupyter notebook using Google Colab, so that one can run those example using a web browser only. 
 
 + Setup circle CI to do:
