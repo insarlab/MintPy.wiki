@@ -1,5 +1,7 @@
 ## Technical features
 
++ add `ref_file` to `writefile.layout_hdf5()` to write the auxliary dataset, similar to the `writefile.write(ref_file)`, so that one could focus on write the primary 2/3D data with `writefile.write_hdf5_block()`
+
 + detailed instruction on the input data requirements, how it's implemented for the current supported products and suggestions to currently un-supported products.
 
 + `conda install mintpy`
