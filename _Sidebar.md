@@ -1,8 +1,9 @@
 **Welcome**
-* [Home](https://github.com/insarlab/PySAR/wiki)
-* [SNAP](https://github.com/insarlab/PySAR/wiki/SNAP-input-data)
+* [Home](https://github.com/insarlab/MintPy/wiki)
+* [SNAP](https://github.com/insarlab/MintPy/wiki/SNAP-input-data)
 
 **Software Design**
-* [DEM](https://github.com/insarlab/PySAR/wiki/DEM)
-* [File Description](https://github.com/insarlab/PySAR/wiki/File-Descriptions)
-* [Dask testing](https://github.com/insarlab/PySAR/wiki/Dask-testing)
+* [To-do list](https://github.com/insarlab/MintPy/wiki/To-do-list)
+* [DEM](https://github.com/insarlab/MintPy/wiki/DEM)
+* [File Description](https://github.com/insarlab/MintPy/wiki/File-Descriptions)
+* [Dask testing](https://github.com/insarlab/MintPy/wiki/Dask-testing)
