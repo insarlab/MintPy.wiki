@@ -1,5 +1,7 @@
 ## Technical features
 
++ beat down the memory/runtime for 1) dem_error.py following the style of ifgram_inversion.py and 2) geocode.py with very large dataset.
+
 + detailed instruction on the input data requirements, how it's implemented for the current supported products and suggestions to currently un-supported products.
 
 + `conda install mintpy`
