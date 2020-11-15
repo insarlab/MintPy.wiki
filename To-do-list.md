@@ -2,11 +2,6 @@
 
 + add example datasets for ARIA and isce/stripmapStack.
 
-+ test the IO speed of indexing in h5py dataset for the 1st dimension of 3D matrix, considering different slicing scenarios in time/space dimension.
-   - ds[flag, r0:r1, c0:c1]
-   - ds[flag.nonzero()[0], r0:r1, c0:c1]
-   - ds[:, r0:r1, c0:c1][flag]
-
 + beat down the memory/runtime for 1) dem_error.py following the style of ifgram_inversion.py and 2) geocode.py with very large dataset.
 
 + detailed instruction on the input data requirements, how it's implemented for the current supported products and suggestions to currently un-supported products.
