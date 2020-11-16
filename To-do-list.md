@@ -1,5 +1,7 @@
 ## Technical features
 
++ change `timeseriesStepModel.h5` file structure (by `dem_error.py`) from `timeseries` type to the one used in `ts2vel.py`: for each date, save as 2D matrix with name `step{YYYYMMDD}`.
+
 + add example datasets for ARIA and isce/stripmapStack.
 
 + beat down the memory/runtime for 1) dem_error.py following the style of ifgram_inversion.py and 2) geocode.py with very large dataset.
