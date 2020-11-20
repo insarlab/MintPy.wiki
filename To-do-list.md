@@ -1,5 +1,7 @@
 ## Technical features
 
++ support 'mintpy.load.magFile' in `prep_aria.py`.
+
 + `utils.readfile.read()` update the output attribute accordingly when `box` and `step` are specified.
 
 + change `timeseriesStepModel.h5` file structure (by `dem_error.py`) from `timeseries` type to the one used in `ts2vel.py`: for each date, save as 2D matrix with name `step{YYYYMMDD}`.
