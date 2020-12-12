@@ -10,7 +10,7 @@ An effort has been made in MintPy to integrate the outputs of SNAP directly for 
 + Only geocoded (SNAP terrain correction step) data are supported so far. However, support for datasets in radar geometry should be easy to add.
 + Only tested on Sentinel-1.
 + No formal comparison / assessment has been done yet. Use it at your own risk.
-+ Contributions are more than welcomed.
++ **We want your help!** This page is by no means comprehensive. Contributions in terms of notes, explanations, screenshots, tips, etc., are highly desired. ANYONE could edit this page.
 
 ### SNAP Workflow ###
 
