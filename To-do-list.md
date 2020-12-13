@@ -19,8 +19,4 @@
 
 ## Algorithm features
 
-+ support multilooking during load_data, to better handle the large dataset.
-  - for unwrapPhase, complex multilooking should be applied; and spatial coherence should be re-estimated based on the multilooked unwrapped interferogram because averaging spatial coherence does not make sense.
-  - [done] for geometry, nearest neighbor sampling should be used instead of averaging.
-
 + output uncertainty time-series
