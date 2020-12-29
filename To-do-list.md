@@ -1,6 +1,6 @@
 ## Technical features
 
-+ add example datasets for ARIA and isce/stripmapStack.
++ add example datasets for ISCE-2 stripmap/alosStack.
 
 + detailed instruction on the input data requirements, how it's implemented for the current supported products and suggestions to currently un-supported products.
 
@@ -16,6 +16,12 @@
   - (maybe even) update conda build
 
 + add `utils/writefile/write_binary()` similar to read_binary() to be generic, and retire those individual functions.
+
++ add `mintpy.utils.print()` for flexible printing and logging
+   - bool argument `print_msg` to replace vprint() in view.py.
+   - bool argument `log` to turn on/off logging to a local file `mintpy.log` in the current directory via [`rich.console`](https://rich.readthedocs.io/en/latest/console.html#file-output)
+   - str argument `syntax` such as "python", "bash", "csh", "cfg", etc. to highlight output syntax via [`rich.syntax`](https://rich.readthedocs.io/en/latest/syntax.html#)
+
 
 ## Algorithm features
 
