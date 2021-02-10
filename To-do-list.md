@@ -1,6 +1,8 @@
 ## Technical features
 
-+ add example datasets for ISCE-2 stripmap/alosStack.
++ add example datasets for ISCE-2/alosStack.
+
++ add example datasets for ISCE-2/stripmapStack using AlosAT424 dataset on Kirishima (with GACOS correction test).
 
 + view: support fault overlay for geocoded files from public available dataset.
 
