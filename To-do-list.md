@@ -6,8 +6,6 @@
 
 + view: support fault overlay for geocoded files from public available dataset.
 
-+ detailed instruction on the input data requirements, how it's implemented for the current supported products and suggestions to currently un-supported products.
-
 + `conda install mintpy`
 
 + Add documents on using [Panoply](https://www.giss.nasa.gov/tools/panoply/) to visualize HDF5 files, similar to [ARIA example](https://aria.jpl.nasa.gov/node/100).
