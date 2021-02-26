@@ -6,6 +6,12 @@
 
 + view: support fault overlay for geocoded files from public available dataset.
 
++ save_kmz_timeseries:
+   - customizable levels of steps/details
+   - write a guide to related details to the "eye alt" on Google Earth to guide users
+   - write a guide to find the memory limit of each computer and convert it to the setting of the script.
+   - define the initial Y-axis range of the time-series plot for the whole image. This range is currently scaled to each point, thus difficult to have a comparable view among different points.
+
 + `conda install mintpy`
 
 + Add documents on using [Panoply](https://www.giss.nasa.gov/tools/panoply/) to visualize HDF5 files, similar to [ARIA example](https://aria.jpl.nasa.gov/node/100).
