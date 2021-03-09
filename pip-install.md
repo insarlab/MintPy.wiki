@@ -24,7 +24,7 @@ python3 -m twine upload --repository testpypi dist/* --verbose
 pip install --index-url https://test.pypi.org/simple/ --no-deps mintpy_test4==1.2.3
 ```
 
-### 4. Testing with [PyPI](https://pypi.org/project/mintpy/)
+### 4. Upload to [PyPI](https://pypi.org/project/mintpy/)
 
 ```bash
 python3 -m twine upload dist/* --verbose
