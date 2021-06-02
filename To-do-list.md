@@ -1,5 +1,9 @@
 ## Technical features
 
++ timeseries2velocity.py:
+   - rename to ts2time_func.py
+   - save the output as timeFunc.h5 and timeFuncStd.h5. This would 1) eliminate the special "--nosearch" consideration of `view.py velocity.h5 dset` and 2) improve the visualization of the velocity file because velocity and velocityStd usually has very different color range.
+
 + add example datasets for ISCE-2/alosStack.
 
 + add example datasets for ISCE-2/stripmapStack using AlosAT424 dataset on Kirishima (with GACOS correction test).
