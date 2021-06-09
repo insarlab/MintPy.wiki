@@ -1,5 +1,7 @@
 ## Technical features
 
++ test the impact of `OMP_NUM_THREADS` on ifgram_inversion.py with dask and geocode.py and ignore it in the code temporarily if necessary.
+
 + timeseries2velocity.py:
    - rename to ts2time_func.py
    - save the output as timeFunc.h5 and timeFuncStd.h5. This would 1) eliminate the special "--nosearch" consideration of `view.py velocity.h5 dset` and 2) improve the visualization of the velocity file because velocity and velocityStd usually has very different color range.
