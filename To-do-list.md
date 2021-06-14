@@ -1,5 +1,7 @@
 ## Technical features
 
++ PyCuAmpcor: output file in same size and grid if skip len/wid is the same and chip/search win are different.
+
 + test the impact of `OMP_NUM_THREADS` on ifgram_inversion.py with dask and geocode.py and ignore it in the code temporarily if necessary.
 
 + timeseries2velocity.py:
