@@ -9,7 +9,7 @@
 + update installation note:
    - remove pyaps dependencies from mintpy repo
    - add `conda -c conda-forge install mintpy` on README
-   - use installation.md for `install from source`, with Linux as the example, followed by account setups; and extra notes for macOS and windows.
+   - use installation.md for `pip install` and `install from source`, with Linux as the example, followed by account setups; and extra notes for macOS and windows.
    - release version 1.3.2
 
 + timeseries2velocity.py:
