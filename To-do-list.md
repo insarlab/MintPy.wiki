@@ -1,8 +1,16 @@
 ## Technical features
 
-+ PyCuAmpcor: output file in same size and grid if skip len/wid is the same and chip/search win are different.
++ PyAPS:
+   - move pyaps to insarlab
+   - support reading credential from HOME dir
+   - remove obsolete test script and convert test_ECMWF.ipynb to test_pyaps.py
+   - update conda-forge version/url and install note on github
 
-+ test the impact of `OMP_NUM_THREADS` on ifgram_inversion.py with dask and geocode.py and ignore it in the code temporarily if necessary.
++ update installation note:
+   - remove pyaps dependencies from mintpy repo
+   - add `conda -c conda-forge install mintpy` on README
+   - use installation.md for `install from source`, with Linux as the example, followed by account setups; and extra notes for macOS and windows.
+   - release version 1.3.2
 
 + timeseries2velocity.py:
    - rename to ts2time_func.py
@@ -10,7 +18,7 @@
 
 + add example datasets for ISCE-2/alosStack.
 
-+ add example datasets for ISCE-2/stripmapStack using AlosAT424 dataset on Kirishima (with GACOS correction test).
++ add example datasets for ISCE-2/stripmapStack using AlosAT424 dataset on Kirishima.
 
 + view: support fault overlay for geocoded files from public available dataset.
 
@@ -20,8 +28,6 @@
    - write a guide to find the memory limit of each computer and convert it to the setting of the script.
    - define the initial Y-axis range of the time-series plot for the whole image. This range is currently scaled to each point, thus difficult to have a comparable view among different points.
 
-+ `conda install mintpy`
-
 + Add documents on using [Panoply](https://www.giss.nasa.gov/tools/panoply/) to visualize HDF5 files, similar to [ARIA example](https://aria.jpl.nasa.gov/node/100).
 
 + Add interactive jupyter notebook using Google Colab, so that one can run those example using a web browser only. 
@@ -30,8 +36,6 @@
   - add unit test for the most vulnerable functions
   - update docker image
   - (maybe even) update conda build
-
-+ add `utils/writefile/write_binary()` similar to read_binary() to be generic, and retire those individual functions.
 
 + add `mintpy.utils.print()` for flexible printing and logging
    - bool argument `print_msg` to replace vprint() in view.py.
