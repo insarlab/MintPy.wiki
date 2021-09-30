@@ -3,7 +3,7 @@
 + PyAPS:
    - move pyaps to insarlab
    - support reading credential from HOME dir
-   - remove obsolete test script and convert test_ECMWF.ipynb to test_pyaps.py
+   - remove obsolete test script and convert test_ECMWF.ipynb to test_pyaps.py [re-check test data and upload to zenodo if necessary]
    - update conda-forge version/url and install note on github
 
 + update installation note:
