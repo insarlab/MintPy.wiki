@@ -1,16 +1,18 @@
-## Technical features
+## version 1.3.2
 
-+ PyAPS:
++ PyAPS code cleanup:
    - move pyaps to insarlab
    - support reading credential from HOME dir
    - remove obsolete test script and convert test_ECMWF.ipynb to test_pyaps.py [re-check test data and upload to zenodo if necessary]
    - update conda-forge version/url and install note on github
 
-+ update installation note:
++ mintpy installation note update:
    - remove pyaps dependencies from mintpy repo
    - add `conda -c conda-forge install mintpy` on README
    - use installation.md for `pip install` and `install from source`, with Linux as the example, followed by account setups; and extra notes for macOS and windows.
-   - release version 1.3.2
+
+
+## Technical features
 
 + timeseries2velocity.py:
    - rename to ts2time_func.py
