@@ -1,5 +1,7 @@
 ## version 1.3.2
 
++ Move all the images from yunjunz's personal website to mintpy's GitHub wiki repo, for better independency and more robust against the firewalls from countries to wordpress.com
+
 + PyAPS code cleanup:
    - move pyaps to insarlab
    - support reading credential from HOME dir
