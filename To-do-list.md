@@ -3,10 +3,7 @@
 + Move all the images from yunjunz's personal website to mintpy's GitHub wiki repo, for better independency and more robust against the firewalls from countries to wordpress.com
 
 + PyAPS code cleanup:
-   - move pyaps to insarlab
-   - support reading credential from HOME dir
-   - remove obsolete test script and convert test_ECMWF.ipynb to test_pyaps.py [re-check test data and upload to zenodo if necessary]
-   - update conda-forge version/url and install note on github
+   - update conda-forge version/url
 
 + mintpy installation note update:
    - remove pyaps dependencies from mintpy repo
