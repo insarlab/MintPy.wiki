@@ -1,8 +1,5 @@
 ### version 1.3.2
 
-+ PyAPS code cleanup:
-   - update conda-forge version/url
-
 + mintpy installation note update:
    - remove pyaps dependencies from mintpy repo
    - add `conda -c conda-forge install mintpy` on README
