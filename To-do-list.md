@@ -1,6 +1,5 @@
 ## version 1.3.2
 
-+ Move all the images from yunjunz's personal website to mintpy's GitHub wiki repo, for better independency and more robust against the firewalls from countries to wordpress.com
 
 + PyAPS code cleanup:
    - update conda-forge version/url
@@ -10,6 +9,9 @@
    - add `conda -c conda-forge install mintpy` on README
    - use installation.md for `pip install` and `install from source`, with Linux as the example, followed by account setups; and extra notes for macOS and windows.
 
++ Move all the images from yunjunz's personal website to mintpy's GitHub wiki repo, for better independency and more robust against the firewalls from countries to wordpress.com
+
++ Move the user forum to Discourse for a better interaction experience.
 
 ## Technical features
 
