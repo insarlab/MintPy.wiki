@@ -1,5 +1,4 @@
-## version 1.3.2
-
+### version 1.3.2
 
 + PyAPS code cleanup:
    - update conda-forge version/url
@@ -9,11 +8,11 @@
    - add `conda -c conda-forge install mintpy` on README
    - use installation.md for `pip install` and `install from source`, with Linux as the example, followed by account setups; and extra notes for macOS and windows.
 
+### Technical features
+
 + Move all the images from yunjunz's personal website to mintpy's GitHub wiki repo, for better independency and more robust against the firewalls from countries to wordpress.com
 
 + Move the user forum to Discourse for a better interaction experience.
-
-## Technical features
 
 + timeseries2velocity.py:
    - rename to ts2time_func.py
@@ -47,6 +46,6 @@
 
 + add API document with usage extracted from code and with the source link, e.g. [geocube](https://corteva.github.io/geocube/stable/geocube.html#)
 
-## Algorithm features
+### Algorithm features
 
 + output uncertainty time-series
