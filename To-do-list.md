@@ -1,7 +1,3 @@
-### version 1.3.2
-
-+ merge docker image PR
-+ cut release for v1.3.2
 
 ### Technical features
 
