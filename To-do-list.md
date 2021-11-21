@@ -1,9 +1,8 @@
 ### version 1.3.2
 
-+ mintpy installation note update:
-   - remove pyaps dependencies from mintpy repo
-   - add `conda -c conda-forge install mintpy` on README
-   - use installation.md for `pip install` and `install from source`, with Linux as the example, followed by account setups; and extra notes for macOS and windows.
++ update pyaps3 for version 0.3.1
++ merge docker image PR
++ cut release for v1.3.2
 
 ### Technical features
 
