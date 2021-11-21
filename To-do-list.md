@@ -1,6 +1,6 @@
 ### version 1.3.2
 
-+ update pyaps3 for version 0.3.1
++ update pyaps3 for version 0.3.1 [and its PyPI and conda-forge distributions]
 + merge docker image PR
 + cut release for v1.3.2
 
