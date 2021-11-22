@@ -28,7 +28,6 @@
 + Setup circle CI to do:
   - add unit test for the most vulnerable functions
   - update docker image
-  - (maybe even) update conda build
 
 + add `mintpy.utils.print()` for flexible printing and logging
    - bool argument `print_msg` to replace vprint() in view.py.
