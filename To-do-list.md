@@ -1,6 +1,8 @@
 
 ### Technical features
 
++ support Python 3.9
+
 + Move all the images from yunjunz's personal website to mintpy's GitHub wiki repo, for better independency and more robust against the firewalls from countries to wordpress.com
 
 + Move the user forum to Discourse for a better interaction experience.
