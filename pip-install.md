@@ -13,7 +13,7 @@ conda install pip setuptools wheel twine --yes
 
 ```bash
 cd $MINTPY_HOME
-rm -r *egg-info build dist
+rm -r build dist *egg-info src/*egg-info 
 python3 setup.py sdist bdist_wheel
 ```
 
