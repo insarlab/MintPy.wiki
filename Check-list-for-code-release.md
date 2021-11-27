@@ -1,7 +1,8 @@
 ### Before new release
 
-+ docs/README: update badge version number
-+ mintpy/version.get_release_info(): update default fallback version number and date
++ update version number:
+   - in the badge in the README file
+   - in the code in version.py
 
 ### After new release
 
