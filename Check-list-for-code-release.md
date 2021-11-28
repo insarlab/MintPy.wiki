@@ -1,8 +1,6 @@
 ### Before new release
 
-+ update version number:
-   - in the badge in the README file
-   - in the code in version.py
++ add a released version tag in `version.release_history`.
 
 ### After new release
 
