@@ -5,7 +5,7 @@
 
 + circle CI to update docker image (https://github.com/insarlab/MintPy/pull/696)
 
-+ Move all the images from yunjunz's personal website to mintpy's GitHub wiki repo, for better independency and more robust against the firewalls from countries to wordpress.com
++ Move all the images from yunjunz's personal website to a github repo (mintpy wiki, mintpy-tutorial, or create a new one just for images, or yunjunz's github page?), for better independency and more robust against the firewalls from countries to wordpress.com
 
 
 ### Technical features
