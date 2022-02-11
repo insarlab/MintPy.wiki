@@ -1,11 +1,16 @@
 
+### To-do list for version 1.3.3
+
++ support Python 3.9, and maybe 3.10
+
++ circle CI to update docker image (https://github.com/insarlab/MintPy/pull/696)
+
++ Move all the images from yunjunz's personal website to mintpy's GitHub wiki repo, for better independency and more robust against the firewalls from countries to wordpress.com
+
+
 ### Technical features
 
 + `mintpy.constants` module for all the used constant parameters and values.
-
-+ support Python 3.9
-
-+ Move all the images from yunjunz's personal website to mintpy's GitHub wiki repo, for better independency and more robust against the firewalls from countries to wordpress.com
 
 + Move the user forum to Discourse for a better interaction experience.
 
@@ -29,9 +34,7 @@
 
 + Add interactive jupyter notebook using Google Colab, so that one can run those example using a web browser only. 
 
-+ Setup circle CI to do:
-  - add unit test for the most vulnerable functions
-  - update docker image
++ Add unit test for the most vulnerable functions
 
 + add `mintpy.utils.print()` for flexible printing and logging
    - bool argument `print_msg` to replace vprint() in view.py.
