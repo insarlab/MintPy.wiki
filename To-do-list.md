@@ -12,6 +12,8 @@
 
 + `mintpy.constants` module for all the used constant parameters and values.
 
++ Explore the GPU-speedup with [`cupy`](https://docs.cupy.dev/en/stable/reference/generated/cupy.linalg.lstsq.html#cupy.linalg.lstsq) for `ifgram_inversion.py`
+
 + Move the user forum to Discourse for a better interaction experience.
 
 + timeseries2velocity.py:
