@@ -1,8 +1,6 @@
 
 ### To-do list for version 1.3.3
 
-+ support Python 3.9, and maybe 3.10
-
 + circle CI to update docker image (https://github.com/insarlab/MintPy/pull/696)
 
 + Move all the images from yunjunz's personal website to a github repo (mintpy wiki, mintpy-tutorial, or create a new one just for images, or yunjunz's github page?), for better independency and more robust against the firewalls from countries to wordpress.com
