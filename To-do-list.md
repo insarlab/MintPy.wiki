@@ -1,5 +1,4 @@
-
-### To-do list for version 1.3.3
++ support plotting lat/lon axis labels inside the image, to save space in publication figures.
 
 + circle CI to update docker image (https://github.com/insarlab/MintPy/pull/696)
 
