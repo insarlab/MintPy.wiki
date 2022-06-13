@@ -1,3 +1,5 @@
++ add `mintpy.multilook.method = nearest, mean, median` option for observation dataset, e.g. unwrapPhase/coherence, range/azimuthOffset(Std), offsetSNR. For geometry & connComp, it's hardwired to `nearest`.
+
 + merge `unwrap_error_bridging.py` and `unwrap_error_phase_closure.py` into `unwrap_error.py`.
 
 + circle CI to update docker image (https://github.com/insarlab/MintPy/pull/696)
