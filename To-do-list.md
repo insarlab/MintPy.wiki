@@ -1,7 +1,5 @@
 + add `mintpy.multilook.method = nearest, mean, median` option for observation dataset, e.g. unwrapPhase/coherence, range/azimuthOffset(Std), offsetSNR. For geometry & connComp, it's hardwired to `nearest`.
 
-+ In `data.rsc` file, save `AZIMUTH/RANGE_PIXEL_SIZE` in full resolution, with `A/RLOOKS=1`; then in `prep_isce.prepare_stack/geometry()`, calculate A/RLOOKS on the fly, and update `AZIMUTH/RANGE_PIXEL_SIZE`. To support dataset with different resolutions, such as ionStack.h5 and timeseriesIon.h5; or offset stacks.
-
 + merge `unwrap_error_bridging.py` and `unwrap_error_phase_closure.py` into `unwrap_error.py`.
 
 + circle CI to update docker image (https://github.com/insarlab/MintPy/pull/696)
