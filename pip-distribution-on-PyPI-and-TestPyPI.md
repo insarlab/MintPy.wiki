@@ -21,7 +21,7 @@ python3 setup.py sdist bdist_wheel
 
 ```bash
 python3 -m twine upload --repository testpypi dist/* --verbose
-pip install --index-url https://test.pypi.org/simple/ --no-deps mintpy_test4==1.2.3
+pip install --index-url https://test.pypi.org/simple/ --no-deps mintpy==1.2.3
 ```
 
 ### 4. Upload to [PyPI](https://pypi.org/project/mintpy/)
