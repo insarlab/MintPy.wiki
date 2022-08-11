@@ -4,7 +4,8 @@
 
 ### After new release
 
-+ update pypi archive following [pip install](https://github.com/insarlab/MintPy/wiki/pip-install)
++ update pypi archive following [PyPI distribution](https://github.com/insarlab/MintPy/wiki/PyPI-distribution-with-pip-install)
+   - This is auto-triggered via GitHub Actions.
 
 + update conda-forge archive in https://github.com/conda-forge/mintpy-feedstock
    - This is auto-triggered in the conda-forge feedstock repo.
