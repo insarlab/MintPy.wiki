@@ -1,3 +1,7 @@
++ view.py:
+   - identify manual input of `-v -pi pi` with proper colorbar notation
+   - add `--interpolation` option to be able to change the `imshow(interpolation)` option.
+
 + replace `setup.py` with `setup.cfg` for mintpy and/or pysolid, pyaps3 (https://github.com/insarlab/MintPy/pull/827)
 
 + merge `unwrap_error_bridging.py` and `unwrap_error_phase_closure.py` into `unwrap_error.py`.
