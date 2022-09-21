@@ -48,3 +48,9 @@
 ### Algorithm features
 
 + output uncertainty time-series
+
+### Design consideration for the next major version
+
++ use empty `mintpy.objects.__init__.py` file
+
++ replace `objects` and `utils` sub-module names with more meaningful group names, e.g., `geometry`, `stdproc`, etc.
