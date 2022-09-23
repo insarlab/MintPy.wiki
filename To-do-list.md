@@ -55,3 +55,7 @@
 + use empty `mintpy.objects.__init__.py` file
 
 + replace `objects` and `utils` sub-module names with more meaningful group names, e.g., `geometry`, `stdproc`, etc.
+
+### Random stuff
+
++ convert the isce2 earthdef archive into github issues/discussions using redmine to github (suggested by Piyush).
