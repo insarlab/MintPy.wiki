@@ -46,9 +46,11 @@
 
 + add API document with usage extracted from code and with the source link, e.g. [geocube](https://corteva.github.io/geocube/stable/geocube.html#)
 
-### Algorithm features
+### Algorithm features & functionalities
 
 + output uncertainty time-series
+
++ `multilook.py`: support SLC.
 
 ### Design consideration for the next major version
 
