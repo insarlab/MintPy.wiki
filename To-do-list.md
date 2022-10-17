@@ -1,3 +1,4 @@
+
 + view.py:
    - identify manual input of `-v -pi pi` with proper colorbar notation
    - add `--interpolation` option to be able to change the `imshow(interpolation)` option.
@@ -9,6 +10,14 @@
 + Move all the images from yunjunz's personal website to a github repo (mintpy wiki, mintpy-tutorial, or create a new one just for images, or yunjunz's github page?), for better independency and more robust against the firewalls from countries to wordpress.com. 
    - Style reference: https://github.com/Textualize/rich/blob/master/README.md
 
+### To-do list for version 1.5.0
+
++ `plate_motion`: 
+   - remove dependencies on astropy and platemotion;
+   - support input plate name
+   - integrate into smallbaselineApp.py
+
++ integrate ionospheric time-series estimation and correction into smallbaselineApp.py
 
 ### Technical features
 
