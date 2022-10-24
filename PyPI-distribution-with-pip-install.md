@@ -14,19 +14,19 @@ conda install pip setuptools wheel twine --yes
 ```bash
 cd $MINTPY_HOME
 rm -r build dist *egg-info src/*egg-info 
-python3 setup.py sdist bdist_wheel
+python -m setup sdist bdist_wheel
 ```
 
 ### 3. Testing with [Test PyPI](https://test.pypi.org/project/mintpy-test/)
 
 ```bash
-python3 -m twine upload --repository testpypi dist/* --verbose
+python -m twine upload --repository testpypi dist/* --verbose
 pip install --index-url https://test.pypi.org/simple/ --no-deps mintpy==1.2.3
 ```
 
 ### 4. Upload to [PyPI](https://pypi.org/project/mintpy/)
 
 ```bash
-python3 -m twine upload dist/* --verbose
+python -m twine upload dist/* --verbose
 pip install mintpy
 ```
