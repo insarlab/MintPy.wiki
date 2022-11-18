@@ -12,11 +12,13 @@
    - Style reference: https://github.com/Textualize/rich/blob/master/README.md
 
 + `plate_motion`: 
-   - integrate into smallbaselineApp.py via template options as below, with the former having a higher than the later on, to avoid potential conflicts.
+   - support time-series as input
+   - integrate into smallbaselineApp.py via template options as below, with the former having a higher than the latter one, to avoid potential conflicts. This is fed as `plate_motion.py -t` option.
       - `mintpy.plateMotion.plate`
       - `mintpy.plateMotion.omegaCart`
       - `mintpy.plateMotion.omegaSph`
       - `mintpy.plateMotion.constVelo`
+   - support `--update` option to auto-skip via a `run_or_skip()`.
 
 + integrate ionospheric time-series estimation and correction into smallbaselineApp.py
 
