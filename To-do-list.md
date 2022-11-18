@@ -4,18 +4,19 @@
    - add `--interpolation` option to be able to change the `imshow(interpolation)` option.
 
 + replace `setup.py` with `setup.cfg` for mintpy and/or pysolid, pyaps3 (https://github.com/insarlab/MintPy/pull/827)
+   - use `pyproject.toml` file instead.
 
 + merge `unwrap_error_bridging.py` and `unwrap_error_phase_closure.py` into `unwrap_error.py`.
 
 + Move all the images from yunjunz's personal website to a github repo (mintpy wiki, mintpy-tutorial, or create a new one just for images, or yunjunz's github page?), for better independency and more robust against the firewalls from countries to wordpress.com. 
    - Style reference: https://github.com/Textualize/rich/blob/master/README.md
 
-### To-do list for version 1.5.0
-
 + `plate_motion`: 
-   - remove dependencies on astropy and platemotion;
-   - support input plate name
-   - integrate into smallbaselineApp.py
+   - integrate into smallbaselineApp.py via template options as below, with the former having a higher than the later on, to avoid potential conflicts.
+      - `mintpy.plateMotion.plate`
+      - `mintpy.plateMotion.omegaCart`
+      - `mintpy.plateMotion.omegaSph`
+      - `mintpy.plateMotion.constVelo`
 
 + integrate ionospheric time-series estimation and correction into smallbaselineApp.py
 
