@@ -1,8 +1,14 @@
 ### Version 0.1
 
 + /src/mintpy
+   - /atmosphere
+       - ionex
+       - iono
+       - turbulence
+       - ...
    - /cli
        - ...
+   - constants
    - /correction
        - closure_phase_bias
        - dem_error
@@ -25,35 +31,31 @@
        - smallbaseline*.cfg
        - template
        - ...
-   - /image
-       - add
-       - diff
-       - image_math
-       - image_stitch
-       - subset
+   - /io
+       - readfile
+       - writefile
+       - giant
+       - gnss <-- gps
    - /legacy
    - /objects
        - cluster
-       - colors
        - conn_comp
-       - constants
        - coord
-       - giant
-       - gnss
-       - ionex
        - progress
-       - ramp
        - resample
-       - sensor
        - stack
        - stack_dict
    - /plot
+       - colors
        - default
+       - map
        - plot_coherence_matrix
        - plot_network
        - plot_transection
        - tsview
        - view
+       - utils <-- plot
+       - utils_ext? <-- plot_ext
    - /prep
        - prep_aria
        - prep_cosicorr
@@ -62,22 +64,28 @@
        - save_gbis
        - save_gdal
        - ...
-   - /simulation
+   - /signal
        - decorrelation
-       - turbulence
-       - iono
+       - ramp
+       - time_func
        - ...
    - /stdproc
+       - add
        - asc_desc2horz_vert
+       - diff
        - geocode
        - ifgram_inversion
+       - image_math
+       - image_stitch
        - mask
        - modify_network
        - multilook
        - reference_date
        - reference_point
+       - sensor
        - spatial_average
        - spatial_filter
+       - subset
        - temporal_average
        - temporal_filter
        - temporal_derivative
@@ -87,18 +95,12 @@
        - arg_utils
        - attribute
        - isce_utils
-       - map
        - network
-       - plot
-       - plot_ext
        - ptime
-       - readfile
        - s1_utils
-       - time_func
        - utils
        - utils0
        - utils1
-       - writefile
 
 1. there should be an `io` sub-module to include read/write file, prep/save
 2. `utils*.py` need to be split into sub-modules with more meaningful names
