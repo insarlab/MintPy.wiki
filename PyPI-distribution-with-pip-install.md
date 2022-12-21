@@ -14,7 +14,8 @@ mamba install pip setuptools wheel twine --yes
 ```bash
 cd $MINTPY_HOME
 rm -r build dist *egg-info src/*egg-info 
-python -m setup sdist bdist_wheel
+# OLD: python -m setup sdist bdist_wheel
+python -m build --sdist --wheel --outdir dist/ .
 ```
 
 ### 3. Testing with [Test PyPI](https://test.pypi.org/project/mintpy-test/)
