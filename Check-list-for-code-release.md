@@ -1,6 +1,7 @@
 ### Before new release
 
-+ add a released version tag in `version.release_history`, except for pysolid, which is using `setuptools-scm` based on git.
++ add a released version tag in `version.release_history`
+   - except for pyaps and pysolid, which are using `setuptools-scm` based on git.
 
 ### After new release
 
