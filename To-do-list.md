@@ -1,6 +1,7 @@
 + use `tqdm` instead of `mintpy.objects.progressBar` object, because:
    - it's simpler to use: 0-1 lines vs. 3 lines
    - `tqdm` use pure python, while `progressBar` use numpy
+   - start testing with `ifgram_inversion.py` for the overhead performance evaluation, then expand to the entire package.
 
 + view.py:
    - identify manual input of `-v -pi pi` with proper colorbar notation
