@@ -1,5 +1,5 @@
 + use `tqdm` instead of `mintpy.objects.progressBar` object, because:
-   - it's simpler to use: 0-1 lines vs. 3 lines
+   - it's simpler to use: 0-2 lines vs. 3 lines
    - `tqdm` use pure python, while `progressBar` use numpy
    - start testing with `ifgram_inversion.py` for the overhead performance evaluation, then expand to the entire package.
 
