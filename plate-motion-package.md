@@ -1,12 +1,10 @@
 ```bash
 /docs   -  documentatios, notebooks
 /src/{pkg_name}
-    # low-level scripts
-    euler_pole.py              # object definition
-    plate_motion_model/pmm.py  # PMM info
-    # high-level
-    plate_motion.py            # calculate PMM in ENU
-    plot/utils.py              # funcs to read and plot PMM
+    euler_pole.py                    # object definition
+    plate_motion_model/pmm/model.py  # PMM info
+    plot/utils.py                    # funcs to read and plot PMM
+    plate_motion.py                  # calculate PMM in ENU [high level func]
     /data
         /GSRM
         /MORVEL56
