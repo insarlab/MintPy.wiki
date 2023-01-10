@@ -5,7 +5,7 @@
     plate_motion_model/pmm/model.py  # PMM info
     plot/utils.py                    # funcs to read and plot PMM
     plate_motion.py                  # calculate PMM in ENU [high level func]
-    /data
+    /plate_boundary
         /GSRM
         /MORVEL56
 /tests
