@@ -18,3 +18,11 @@ For the current mintpy PR:
 
 + All upper case for plate abbreviations
 + move `--plate` to `--om-cart` from mintpy.cli.plate_motion to mintpy.plate_motion
+
+### Potential names?
+
+`platemotion` and `pmm` are taken, unfortunately.
+
++ `simpleplate`
++ `eulerpole`
++ `platemotionlib`
