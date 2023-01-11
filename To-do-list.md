@@ -1,3 +1,6 @@
++ merge `legacy/load2hdf5.py` into `load_data.py` as the former can be handy.
+   - make `-t` and `-f` as mutually exclusive options, to switch between loading via template file and loading into single h5 file.
+
 + use `tqdm` instead of `mintpy.objects.progressBar` object, because:
    - it's simpler to use: 0-2 lines vs. 3 lines
    - `tqdm` use pure python, while `progressBar` use numpy
