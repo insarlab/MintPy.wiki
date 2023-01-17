@@ -21,7 +21,7 @@ For the current mintpy PR:
 
 ### Potential names?
 
-[`platemotion`](https://github.com/lcx366/PlateTectonic), `pmm`, `pyplate`, 'pyeuler' are taken, unfortunately.
+[`platemotion`](https://github.com/lcx366/PlateTectonic), `pmm`, `pyplate`, `pyeuler` are taken, unfortunately.
 After checking on [PyPi.org](https://pypi.org/) and [conda-forge.org](https://conda-forge.org/feedstock-outputs/), here are some names that are still available:
 - [ ] `simpleplate`
 - [ ] `eulerpole`
