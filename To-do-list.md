@@ -1,3 +1,5 @@
++ leverage the `numTriNonzeroIntAmbiguity.h5` info for `unwrap_error_bridging` as in Oliver-Cabrera et al. (2021).
+
 + merge `legacy/load2hdf5.py` into `load_data.py` as the former can be handy.
    - make `-t` and `-f` as mutually exclusive options, to switch between loading via template file and loading into single h5 file.
 
