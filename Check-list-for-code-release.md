@@ -12,4 +12,4 @@
    - This is auto-triggered in the conda-forge feedstock repo for mintpy, pysolid and pyaps.
    - Manually changes are required if:
        - If there are changes of dependencies (in setup.py, requirements.txt files, etc.)
-       - [For MintPy only] If new executable scripts are added, or existing executable scripts are removed, update the setup.py in the feedstock repo.
+       - [For MintPy only] If new executable scripts are added, or existing executable scripts are removed, update the `meta.yaml/build/entry_points` in the feedstock repo.
