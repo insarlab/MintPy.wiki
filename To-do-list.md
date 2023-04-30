@@ -13,8 +13,7 @@
    - add `--interpolation` option to be able to change the `imshow(interpolation)` option.
    - draw range/azimuth direction arrows via [`matplotlib AnchoredDirectionArrows`](https://matplotlib.org/stable/api/_as_gen/mpl_toolkits.axes_grid1.anchored_artists.AnchoredDirectionArrows.html)
 
-+ replace `setup.py` with `setup.cfg` for mintpy and/or pysolid, pyaps3 (https://github.com/insarlab/MintPy/pull/827)
-   - use `pyproject.toml` file instead.
++ replace `setup.py` with `pyproject.toml` for mintpy and pysolid (https://github.com/insarlab/MintPy/pull/827)
 
 + apply to be a NumFOCUS-affiliated project.
 
