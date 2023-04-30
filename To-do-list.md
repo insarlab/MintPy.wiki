@@ -35,7 +35,7 @@
 
 ### Technical features
 
-+ Move the user forum to Discourse for a better interaction experience.
++ Move the user forum from Google Group to Discourse for a better interactive experience.
 
 + timeseries2velocity.py:
    - save the output as velocity.h5 and velocityStd.h5. This would 1) eliminate the special "--nosearch" consideration of `view.py velocity.h5 dset` and 2) improve the visualization of the velocity file because velocity and velocityStd usually has very different color range.
