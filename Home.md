@@ -1,2 +1,3 @@
++ To-do list: https://github.com/insarlab/MintPy/wiki/To-do-list
 
-+ [parallel computing using Dask](https://github.com/2gotgrossman/dask-rsmas-presentation) - presentation by David Grossman
++ Roadmap to version 2.0: 
