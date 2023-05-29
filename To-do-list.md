@@ -9,7 +9,6 @@
    - start testing with `ifgram_inversion.py` for the overhead performance evaluation, then expand to the entire package.
 
 + view.py:
-   - identify manual input of `-v -pi pi` with proper colorbar notation
    - add `--interpolation` option to be able to change the `imshow(interpolation)` option.
    - draw range/azimuth direction arrows via [`matplotlib AnchoredDirectionArrows`](https://matplotlib.org/stable/api/_as_gen/mpl_toolkits.axes_grid1.anchored_artists.AnchoredDirectionArrows.html)
 
