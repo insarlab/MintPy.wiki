@@ -32,6 +32,8 @@
 
 + integrate ionospheric time-series estimation and correction into smallbaselineApp.py
 
++ replace `print` statements with python `logging` module
+
 ### Technical features
 
 + Move the user forum from Google Group to Discourse for a better interactive experience.
