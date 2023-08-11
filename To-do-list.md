@@ -9,6 +9,7 @@
    - start testing with `ifgram_inversion.py` for the overhead performance evaluation, then expand to the entire package.
 
 + view.py:
+   - auto plot TS into one figure (for easy quality checking of error corrections) by fixing width and auto adjust figure lengths, to be used in smallbaselineApp for pic folder.
    - draw range/azimuth direction arrows via [`matplotlib AnchoredDirectionArrows`](https://matplotlib.org/stable/api/_as_gen/mpl_toolkits.axes_grid1.anchored_artists.AnchoredDirectionArrows.html)
 
 + replace `setup.py` with `pyproject.toml` for mintpy and pysolid (https://github.com/insarlab/MintPy/pull/827)
