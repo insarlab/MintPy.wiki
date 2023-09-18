@@ -9,7 +9,7 @@
    - /cli
        - ...
    - constants
-   - /correction
+   - /corrections
        - closure_phase_bias
        - dem_error
        - iono_tec
