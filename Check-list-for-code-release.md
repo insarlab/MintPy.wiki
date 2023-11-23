@@ -3,10 +3,12 @@
 + Add a released version tag in `version.release_history`
    - except for pyaps and pysolid, which use `setuptools-scm` based on git.
 
-+ Check potential typos:
-   - Go to `MintPy` directory
-   - Delete the existing `fix_typos` directory if exists
-   - Run `scripts/fix_typos.sh`
++ Check potential typos as below and commit the correctly found fixes:
+
+```bash
+cd ~/tools/MintPy
+./scripts/fix_typos.sh
+```
 
 ### After the new release
 
