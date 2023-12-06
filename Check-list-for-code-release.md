@@ -1,5 +1,7 @@
 ### Before the new release
 
++ Add a released version tag in `version.release_history` [for mintpy only]
+
 + Check potential typos as below and commit the correctly found fixes:
 
 ```bash
