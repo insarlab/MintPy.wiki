@@ -1,3 +1,5 @@
++ support reading OPERA CSLC products in `view.py` and `readfile.py`.
+
 + leverage the `numTriNonzeroIntAmbiguity.h5` info for `unwrap_error_bridging` as in Oliver-Cabrera et al. (2021).
 
 + merge `legacy/load2hdf5.py` into `load_data.py` as the former can be handy.
