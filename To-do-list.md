@@ -1,3 +1,5 @@
++ `view.py`: support plotting common geometries (points, lines, polygons) in KML, GMT and WKT format.
+
 + support reading OPERA CSLC products in `view.py` and `readfile.py`.
 
 + leverage the `numTriNonzeroIntAmbiguity.h5` info for `unwrap_error_bridging` as in Oliver-Cabrera et al. (2021).
