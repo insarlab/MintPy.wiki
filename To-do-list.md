@@ -1,3 +1,12 @@
++ integrate iono correction into `smallbaselineApp.py` via a new script 'iono_split_spectrum.py'. This can be controlled via the following new template options:
+   - `mintpy.ionosphericDelay.method = range_split_spectrum` to turn ON/OFF, which corresponds to a file name suffix `_RSS`
+   - `mintpy.ionosphericDelay.excludeDate(12)` options to modify the iono stack
+   - step name: `correct_ionosphere`, between `correct_SET` and `correct_troposphere`
+   - `iono_split_spectrum.py` will do the following tasks:
+      - run `load_data.py` to load the isce2 generated ionospheric stack into `inputs/ionStack.h5` file
+      - run `modify_network.py` to modify the network of `ionStack.h5` file
+      - run `ifgram_inversion.py` to estimate the iono TS and write the `RSS.h5` file
+
 + `view.py`: support plotting common geometries (points, lines, polygons) in KML, GMT and WKT format.
 
 + support reading OPERA CSLC products in `view.py` and `readfile.py`.
