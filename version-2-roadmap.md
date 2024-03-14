@@ -7,3 +7,8 @@ The mintpy version 2.0 in mind:
    - `readfile.read(fname, dname=None, xstep=1, ystep=1, dtype=None, no_data_values=None, verbose=True)`
 
 + Use `verbose` to replace `print_msg` as the arg name.
+
++ Use neutral names for different coordinate systems (WGS84 and UTM) for the following attribute and option names. Solution: use SNWE instead?
+   - attributes: `REF_LAT/LON`, `LAT/LON_REF1/2/3/4`
+   - template options: `mintpy.subset/reference.lalo`, `mintpy.network.aoiLALO`, `mintpy.geocode.laloStep`
+   - script options: `geocode`, `reference_point`, `save_gbis/kmz/roipac`, `subset`, `view/tsview`
