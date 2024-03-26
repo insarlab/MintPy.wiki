@@ -1,11 +1,17 @@
 The mintpy version 2.0 in mind:
 
+### New features
+
++ Support `ifgramStack.vrt` file, to link all interferogram products, in addition to the current reloaded `ifgramStack.h5` file. Benefits: 1) significantly smaller size; 2) easier to update (adding new interferograms) than HDF5 file. Drawbacks: 1) the mintpy data folder will not be independent anymore. [from Heresh]
+
 ### API syntax
 
 + Use snake_case for all APIs, the rules are: snake_case for all functions and their arguments, the "_" can be omitted only if 1) it's a func argument, AND 2) the leading word can be abbreviated as one letter, e.g. fname, dname, xstep, etc. The incomplete list is as below:
    - `readfile.read(fname, dname=None, xstep=1, ystep=1, dtype=None, no_data_values=None, verbose=True)`
 
 + Use `verbose` to replace `print_msg` as the arg name.
+
++ Use `gnss` to replace `gps` in all circumstances.
 
 ### Documentation
 
