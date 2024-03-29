@@ -1,4 +1,4 @@
-+ integrate iono correction into `smallbaselineApp.py` via a new script 'iono_split_spectrum.py'. This can be controlled via the following new template options:
++ integrate iono correction into `smallbaselineApp.py` via a new script `iono_split_spectrum.py`. This can be controlled via the following new template options:
    - `mintpy.ionosphericDelay.method = split_spectrum` to turn ON/OFF, which corresponds to a file name suffix `_ion`
    - `mintpy.ionosphericDelay.excludeDate(12)` options to modify the iono stack
    - step name: `correct_ionosphere`, between `correct_SET` and `correct_troposphere`
