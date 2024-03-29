@@ -7,6 +7,8 @@
       - run `modify_network.py` to modify the network of `ionStack.h5` file
       - run `ifgram_inversion.py` to estimate the iono TS and write the `ion.h5` file
 
++ `diff.py`: support two time series with different resolutions, e.g. timeseries.h5 and ion.h5, 1) to avoid upsampling the low resolution iono stack from isce2 during load_data, and 2) to save disk space.
+
 + `view.py`: support plotting common geometries (points, lines, polygons) in KML, GMT and WKT format.
 
 + support reading OPERA CSLC products in `view.py` and `readfile.py`.
@@ -42,8 +44,6 @@
       - `mintpy.plateMotion.omegaSph`
       - `mintpy.plateMotion.constVelo`
    - support `--update` option to auto-skip via a `run_or_skip()`.
-
-+ integrate ionospheric time-series estimation and correction into smallbaselineApp.py
 
 + replace `print` statements with python `logging` module
 
