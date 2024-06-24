@@ -6,7 +6,7 @@ We recommend installing MintPy with pip in development mode, a.k.a. `pip install
 
 ```bash
 mamba create --name mintpy
-mamba install pip setuptools wheel twine --yes
+mamba install build pip setuptools wheel twine --yes
 ```
 
 ### 2. [Generating distribution archives](https://packaging.python.org/tutorials/packaging-projects/#generating-distribution-archives)
