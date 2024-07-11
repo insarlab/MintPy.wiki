@@ -1,15 +1,6 @@
-+ integrate iono correction into `smallbaselineApp.py` via a new script `iono_split_spectrum.py`. This can be controlled via the following new template options:
-   - `mintpy.ionosphericDelay.method = split_spectrum` to turn ON/OFF, which corresponds to a file name suffix `_ion`
-   - `mintpy.ionosphericDelay.excludeDate(12)` options to modify the iono stack
-   - step name: `correct_ionosphere`, between `correct_SET` and `correct_troposphere`
-   - `iono_split_spectrum.py` will do the following tasks:
-      - run `load_data.py` to load the isce2 generated ionospheric stack into `inputs/ionStack.h5` file
-      - run `modify_network.py` to modify the network of `ionStack.h5` file
-      - run `ifgram_inversion.py` to estimate the iono TS and write the `ion.h5` file
++ `tsview`: speedup by reading single pixel data on the fly while clicking
 
 + `diff.py`: support two time series with different resolutions, e.g. timeseries.h5 and ion.h5, 1) to avoid upsampling the low resolution iono stack from isce2 during load_data, and 2) to save disk space.
-
-+ `view.py`: support plotting common geometries (points, lines, polygons) in KML, GMT and WKT format.
 
 + support reading OPERA CSLC products in `view.py` and `readfile.py`.
 
@@ -24,6 +15,7 @@
    - start testing with `ifgram_inversion.py` for the overhead performance evaluation, then expand to the entire package.
 
 + view.py:
+   - support plotting common geometries (points, lines, polygons) in KML, GMT and WKT format.
    - auto plot TS into one figure (for easy quality checking of error corrections) by fixing width and auto adjust figure lengths, to be used in smallbaselineApp for pic folder.
    - draw range/azimuth direction arrows via [`matplotlib AnchoredDirectionArrows`](https://matplotlib.org/stable/api/_as_gen/mpl_toolkits.axes_grid1.anchored_artists.AnchoredDirectionArrows.html)
 
