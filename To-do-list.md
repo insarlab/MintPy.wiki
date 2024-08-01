@@ -1,3 +1,7 @@
++ `load_data`: replace the try/except call of `prep_module` with a more meaningful error catch:
+   - if `mintpy.load.*` options exist and are valid, run as designed (with update mode turned ON)
+   - if no or not-existing `mintpy.load.*` options, if the `inputs` folder exists and is valid, give a warning and continue; if the `inputs` folder does not exist, return error and exit.
+
 + `tsview`: speedup by reading single pixel data on the fly while clicking
 
 + `diff.py`: support two time series with different resolutions, e.g. timeseries.h5 and ion.h5, 1) to avoid upsampling the low resolution iono stack from isce2 during load_data, and 2) to save disk space.
