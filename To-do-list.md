@@ -1,3 +1,5 @@
++ `subset.py`: support subsetting files in radar-coord using lat/lon. [Need to refactor the code first, for different scenarios, radar/geo files, radar/geo inputs, different input approaches]
+
 + for `isce2/stripmapStack`, add an `prepSlcTSX.py` to uncompress the TSC data in `*.tar.gz` format.
 
 + `load_data`: replace the try/except call of `prep_module` with a more meaningful error catch:
