@@ -1,39 +1,41 @@
 + `subset.py`: support subsetting files in radar-coord using lat/lon. [Need to refactor the code first, for different scenarios, radar/geo files, radar/geo inputs, different input approaches]
 
-+ for `isce2/stripmapStack`, add an `prepSlcTSX.py` to uncompress the TSC data in `*.tar.gz` format.
++ split `load_data.py` into multiple smaller scripts, i.e. `load_ifgram_stack.py`, `load_geometry.py`, `load_timeseries.py`, with shared functions, for easier maintainance.
+
++ for `isce2/stripmapStack`, add a `prepSlcTSX.py` to uncompress the TSC data in `*.tar.gz` format.
 
 + `load_data`: replace the try/except call of `prep_module` with a more meaningful error catch:
-   - if `mintpy.load.*` options exist and are valid, run as designed (with update mode turned ON)
-   - if no or not-existing `mintpy.load.*` options, if the `inputs` folder exists and is valid, give a warning and continue; if the `inputs` folder does not exist, return error and exit.
+   - If `mintpy.load.*` options exist and are valid, run as designed (with update mode turned ON)
+   - If no or non-existent `mintpy.load.*` options, if the `inputs` folder exists and is valid, give a warning and continue; if the `inputs` folder does not exist, return error and exit.
 
 + overwrite the existing `data.rsc` file if the isce can be imported and the new metadata dict includes more metadata.
 
 + `tsview`: speedup by reading single pixel data on the fly while clicking
 
-+ `diff.py`: support two time series with different resolutions, e.g. timeseries.h5 and ion.h5, 1) to avoid upsampling the low resolution iono stack from isce2 during load_data, and 2) to save disk space.
++ `diff.py`: support two time series with different resolutions, e.g., timeseries.h5 and ion.h5, 1) to avoid upsampling the low-resolution iono stack from isce2 during load_data, and 2) to save disk space.
 
 + support reading OPERA CSLC products in `view.py` and `readfile.py`.
 
 + leverage the `numTriNonzeroIntAmbiguity.h5` info for `unwrap_error_bridging` as in Oliver-Cabrera et al. (2021).
 
 + merge `legacy/load2hdf5.py` into `load_data.py` as the former can be handy.
-   - make `-t` and `-f` as mutually exclusive options, to switch between loading via template file and loading into single h5 file.
+   - make `-t` and `-f` as mutually exclusive options, to switch between loading via template file and loading into a single HDF5 file.
 
 + use `tqdm` instead of `mintpy.objects.progressBar` object, because:
    - it's simpler to use: 0-2 lines vs. 3 lines
-   - `tqdm` use pure python, while `progressBar` use numpy
-   - start testing with `ifgram_inversion.py` for the overhead performance evaluation, then expand to the entire package.
+   - `tqdm` uses pure Python, while `progressBar` uses numpy
+   - Start testing with `ifgram_inversion.py` for the overhead performance evaluation, then expand to the entire package.
 
 + view.py:
-   - support plotting common geometries (points, lines, polygons) in KML, GMT and WKT format.
-   - auto plot TS into one figure (for easy quality checking of error corrections) by fixing width and auto adjust figure lengths, to be used in smallbaselineApp for pic folder.
+   - Support plotting common geometries (points, lines, polygons) in KML, GMT, and WKT format.
+   - Auto-plot TS into one figure (for easy quality checking of error corrections) by fixing the width and auto-adjusting figure lengths, to be used in smallbaselineApp for the pic folder.
    - draw range/azimuth direction arrows via [`matplotlib AnchoredDirectionArrows`](https://matplotlib.org/stable/api/_as_gen/mpl_toolkits.axes_grid1.anchored_artists.AnchoredDirectionArrows.html)
 
-+ apply to be a NumFOCUS-affiliated project.
++ Apply to be a NumFOCUS-affiliated project.
 
 + merge `unwrap_error_bridging.py` and `unwrap_error_phase_closure.py` into `unwrap_error.py`.
 
-+ move all the images from yunjunz's personal website to a github repo (mintpy wiki, mintpy-tutorial, or create a new one just for images, or yunjunz's github page?), for better independency and more robust against the firewalls from countries to wordpress.com. 
++ move all the images from yunjunz's website to a GitHub repo (mintpy wiki, mintpy-tutorial, or create a new one just for images, or yunjunz's github page?), for better independency and more robust against the firewalls from countries to wordpress.com. 
    - Style reference: https://github.com/Textualize/rich/blob/master/README.md
 
 + `plate_motion`: 
