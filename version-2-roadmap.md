@@ -4,6 +4,8 @@ The mintpy version 2.0 in mind:
 
 + Support `ifgramStack.vrt` file, to link all interferogram products, in addition to the current reloaded `ifgramStack.h5` file. Benefits: 1) significantly smaller size; 2) easier to update (adding new interferograms) than HDF5 file. Drawbacks: 1) the mintpy data folder will not be independent anymore. [from Heresh]
 
++ A unified export/output interface, e.g., `save_data.py --fmt` option to specify different format, on the user side; instead of multiple executable scripts. However, the current individual scripts can be organized as sub-modules for easy maintenance.
+
 ### Module structure
 
 A re-organization of the sub-modules is needed, to follow the Python API standard better, and to facilitate the re-usability and maintenance. [Here](https://github.com/insarlab/MintPy/wiki/module-re-organization) is the preliminary plane.
