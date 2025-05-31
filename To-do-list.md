@@ -1,5 +1,7 @@
 + `subset.py`: support subsetting files in radar-coord using lat/lon. [Need to refactor the code first, for different scenarios, radar/geo files, radar/geo inputs, different input approaches]
 
++ `sensor`: use YAML or JSON file to store the sensor parameters, as shown [here](https://github.com/insarlab/MintPy/pull/1354#discussion_r2117150964), instead of using pure Python currently, without showing much of the logic?
+
 + `load_data.py` updates:
    - split `load_data.py` into multiple smaller scripts, i.e. `load_ifgram_stack.py`, `load_geometry.py`, `load_timeseries.py`, with shared functions, for easier maintainance.
    - drop the support of custom config file, and allow the default config file `smallbaselineApp.cfg` only, to simplify the code. Users could use `smallbaselineApp.py custom_config_file -g` to generate the `smallbaselineApp.cfg` file as needed.
