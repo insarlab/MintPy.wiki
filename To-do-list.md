@@ -1,3 +1,7 @@
++ installation:
+   - add `EarthData` account description
+   - use `AUX_DIR` to replace `WEATHER_DIR`, for ERA5, GNSS, GIM datasets; other default dir locations in the code need to be updated as well.
+
 + `subset.py`: support subsetting files in radar-coord using lat/lon. [Need to refactor the code first, for different scenarios, radar/geo files, radar/geo inputs, different input approaches]
 
 + `sensor`: use YAML or JSON file to store the sensor parameters, as shown [here](https://github.com/insarlab/MintPy/pull/1354#discussion_r2117150964), instead of using pure Python currently, without showing much of the logic?
