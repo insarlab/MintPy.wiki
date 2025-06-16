@@ -1,3 +1,5 @@
++ refactor `simulation` module. Maybe ignore the compatiability (for a easier job and for better clarity), given that it's not actually used in any routine workflow, presumely only in Yunjun's 2019 paper?
+
 + installation:
    - add `EarthData` account description
    - use `AUX_DIR` to replace `WEATHER_DIR`, for ERA5, GNSS, GIM datasets; other default dir locations in the code need to be updated as well.
