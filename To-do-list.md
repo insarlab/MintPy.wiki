@@ -1,4 +1,4 @@
-+ refactor `simulation` module. Maybe ignore the compatiability (for a easier job and for better clarity), given that it's not actually used in any routine workflow, presumely only in Yunjun's 2019 paper?
++ refactor `simulation` module. Maybe ignore the compatibility (for an easier job and for better clarity), given that it's not actually used in any routine workflow, presumably only in Yunjun's 2019 paper?
 
 + installation:
    - add `EarthData` account description
@@ -9,8 +9,8 @@
 + `sensor`: use YAML or JSON file to store the sensor parameters, as shown [here](https://github.com/insarlab/MintPy/pull/1354#discussion_r2117150964), instead of using pure Python currently, without showing much of the logic?
 
 + `load_data.py` updates:
-   - split `load_data.py` into multiple smaller scripts, i.e. `load_ifgram_stack.py`, `load_geometry.py`, `load_timeseries.py`, with shared functions, for easier maintainance.
-   - drop the support of custom config file, and allow the default config file `smallbaselineApp.cfg` only, to simplify the code. Users could use `smallbaselineApp.py custom_config_file -g` to generate the `smallbaselineApp.cfg` file as needed.
+   - split `load_data.py` into multiple smaller scripts, i.e. `load_ifgram_stack.py`, `load_geometry.py`, `load_timeseries.py`, with shared functions, for easier maintenance and more flexible usage.
+   - drop the support of the custom config file, and allow the default config file `smallbaselineApp.cfg` only, to simplify the code. Users could use `smallbaselineApp.py custom_config_file -g` to generate the `smallbaselineApp.cfg` file as needed.
 
 + for `isce2/stripmapStack`, add a `prepSlcTSX.py` to uncompress the TSC data in `*.tar.gz` format.
 
