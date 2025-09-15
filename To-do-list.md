@@ -1,3 +1,5 @@
++ github action: link checker as shown in https://github.com/GenericMappingTools/pygmt/actions/runs/17711235135/workflow
+
 + refactor `simulation` module. Maybe ignore the compatibility (for an easier job and for better clarity), given that it's not actually used in any routine workflow, presumably only in Yunjun's 2019 paper?
 
 + installation:
