@@ -1,3 +1,5 @@
++ add "cite this repository" on the side bar
+
 + plot_network: plot coherence in x-axis (B-temp) and Y-axis (B-perp).
 
 + github action: link checker as shown in https://github.com/GenericMappingTools/pygmt/actions/runs/17711235135/workflow
