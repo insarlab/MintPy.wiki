@@ -1,4 +1,4 @@
-+ add "cite this repository" on the side bar
++ add "cite this repository" on the side bar, like [pytorch](https://github.com/pytorch/pytorch).
 
 + plot_network: plot coherence in x-axis (B-temp) and Y-axis (B-perp).
 
