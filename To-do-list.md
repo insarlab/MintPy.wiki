@@ -1,3 +1,9 @@
++ use `wsen` for all extent configuration, to be consistent with burst2safe/compass/dolphin.
+   - mintpy.subset.lalo --> mintpy.subset.wsen            # for both WGS84 and UTM
+   - mintpy.network.aoiLALO --> mintpy.network.aoiWSEN
+   - mintpy.geocode.SNWE    --> mintpy.geocode.wsen
+   - Should adjust lalo to lola for this convention as well?
+
 + `plot_network`: reflect the excluded dates in coherenceHistory.pdf plot.
 
 + use the optional dependency in `pyproject.toml` to cover all required and optional dependencies for testing and difference upstream processors, like https://github.com/fsspec/filesystem_spec/blob/master/pyproject.toml
