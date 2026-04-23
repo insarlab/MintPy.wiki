@@ -1,3 +1,5 @@
++ `plot_network`: reflect the excluded dates in coherenceHistory.pdf plot.
+
 + use the optional dependency in `pyproject.toml` to cover all required and optional dependencies for testing and difference upstream processors, like https://github.com/fsspec/filesystem_spec/blob/master/pyproject.toml
 
 + add "cite this repository" on the side bar, like [pytorch](https://github.com/pytorch/pytorch).
