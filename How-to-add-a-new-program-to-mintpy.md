@@ -18,4 +18,4 @@ The idea is to import the basic (and fast) sub-module `mintpy.utils.arg_utils` a
 
 3. In `src/mintpy/__main__.py` file, add a [sub-parser function](https://github.com/insarlab/MintPy/blob/86b8116af0aeda2ae169e5889b5157a8994657f8/src/mintpy/__main__.py#L57) for your script, and call it in [the main parser function](https://github.com/insarlab/MintPy/blob/86b8116af0aeda2ae169e5889b5157a8994657f8/src/mintpy/__main__.py#L512), so that it's available as `mintpy dem_error` in the command line.
 
-4. In `setup.py` file, add an [entry-point](https://github.com/insarlab/MintPy/blob/86b8116af0aeda2ae169e5889b5157a8994657f8/setup.py#L95) for your script, so that it's available as `dem_error.py` in the command line.
+4. In `pyproject.toml` file, add an [entry-point](https://github.com/insarlab/MintPy/blob/1354ec1aeaf2c1149175d92d2a6da4b83f21ea50/pyproject.toml#L40) for your script, so that it's available as `dem_error.py` in the command line.
